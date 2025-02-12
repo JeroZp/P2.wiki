@@ -35,7 +35,7 @@ Además, el sistema está diseñado para evolucionar hacia un Marketplace de ene
 
 ## _1.5_ Glosario de términos 
 
-Visita nuestra pagina de [Glosario de términos](https://github.com/JeroZp/P2.wiki.git)
+Visita nuestra pagina de [Glosario de términos](Glosario de Términos.md)
  
 <hr>
 
@@ -47,7 +47,7 @@ Técnicas elegidas para la elaboración y licitación de requisitos:
 
 **Reuniones:** Se utilizará un esquema de reuniones periódicas para informar el avance del desarrollo, corregir problemas o discrepancias entre el requerimiento del usuario y el sistema desarrollado de ser necesario, con el objetivo de orientar toda la solución hacia el correcto cumplimiento y satisfacción del requerimiento.
 
-Para revisar la sesiones puede visitar la pagina de [Pruebas de reuniones](https://github.com/JeroZp/P2.wiki.git)
+Para revisar la sesiones puede visitar la pagina de [Pruebas de reuniones](Pruebas de reuniones.md)
 
 ## 2.2 Exploración de antecedentes y aplicaciones similares
 **ENEL X**
