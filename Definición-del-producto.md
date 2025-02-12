@@ -50,7 +50,7 @@ Técnicas elegidas para la elaboración y licitación de requisitos:
 
 Para revisar la sesiones puede visitar la pagina de [Pruebas de reuniones](Pruebas-de-reuniones)
 
-## 2.2 Exploración de antecedentes y aplicaciones similares
+## _2.2_ Exploración de antecedentes y aplicaciones similares
 **ENEL X**
 Lo que diferencia a Enel X de nuestro sistema es que se especializa solo en la parte de monitoreo de energía en tiempo real y está ubicado en Argentina.
 
@@ -111,7 +111,7 @@ Adicional a estos queremos mencionar 2 alternativas que encontramos con IA bajo 
 
 # Sección 3. User story mapping y backlog del producto
 
-## 3.1 Story mapping
+## _3.1_ Story mapping
 
 
 <p align="center">
@@ -122,7 +122,7 @@ Adicional a estos queremos mencionar 2 alternativas que encontramos con IA bajo 
 
 ***
 
-## 3.2 Backlog del producto
+## _3.2_ Backlog del producto
 
 
 ### 📌 Historias de Usuario - Requisitos Funcionales
