@@ -35,7 +35,7 @@ Además, el sistema está diseñado para evolucionar hacia un Marketplace de ene
 
 ## _1.5_ Glosario de términos 
 
-Visita nuestra pagina de [Glosario de términos](Glosario de Términos.md)
+Visita nuestra pagina de [Glosario de términos](Glosario de Términos)
  
 <hr>
 
