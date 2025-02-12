@@ -25,3 +25,107 @@ El alcance funcional de la aplicación incluirá:
 * ## Vista física - Modelo de arquitectura
 ![image](https://github.com/user-attachments/assets/27a28793-d7fe-4734-af20-950ca9376674)
 
+## Guía de Estilo de Programación para React Native con Expo
+## General
+* Usar TypeScript en lugar de JavaScript para mayor seguridad y mantenibilidad.
+* Seguir la estructura recomendada por Expo y React Native.
+* Mantener el código modular y reutilizable.
+## Nomenclatura
+* **Clases y Componentes:** `PascalCase` (e.g., `UserProfileScreen`).
+* **Funciones y Métodos:** `camelCase` (e.g., `handlePress`).
+* **Variables:** `camelCase` (e.g., `userName`).
+* **Constantes: `UPPER_CASE_SNAKE_CASE` (e.g., `API_BASE_URL`).
+* **Archivos: `kebab-case.tsx` (e.g., `user-profile.tsx`).
+* **Hooks personalizados:** `useCamelCase` (e.g., `useFetchData`).
+## Estructura del proyecto
+```bash
+/root
+  ├── src/
+  │   ├── components/ (componentes reutilizables)
+  │   ├── screens/ (pantallas principales)
+  │   ├── navigation/ (configuración de navegación)
+  │   ├── hooks/ (custom hooks)
+  │   ├── context/ (context API state management)
+  │   ├── services/ (llamadas API, autenticación)
+  │   ├── utils/ (funciones auxiliares)
+  │   ├── assets/ (imágenes, fuentes, íconos)
+  ├── App.tsx
+  ├── package.json
+  ├── tsconfig.json
+```
+## Reglas de programación
+### Reglas para componentes
+* Todos los componentes deben ser funciones y usar tipado en TypeScript.
+* No se debe escribir lógica dentro del renderizado, separar en funciones auxiliares o hooks.
+* Cada componente debe estar en su propio archivo dentro de `src/components` o `src/screens`.
+* Los componentes deben ser reutilizables.
+### Ejemplo de Componente en React Native
+
+```tsx
+const MyComponent: React.FC<{ title: string }> = ({ title }) => 
+  return (
+    <View>
+      <Text>{title}</Text>
+    </View>
+  );
+};
+```
+### Reglas para Hooks
+* Todos los hooks personalizados deben comenzar con use (e.g., `useFetchData`).
+* No se deben llamar hooks dentro de condicionales o bucles.
+* Los hooks deben estar en la carpeta `src/hooks` y documentados con comentarios.
+
+```tsx
+const useFetchData = (url: string) => {
+  const [data, setData] = useState(null);
+  useEffect(() => {
+    fetch(url).then(response => response.json()).then(setData);
+  }, [url]);
+  return data;
+};
+```
+### Reglas para Manejo de estado
+*  Usar `useState` solo para estados locales, evitar su uso para datos complejos
+### Reglas para Rutas y Navegación
+* Toda pantalla debe estar registrada en `src/navigation`.
+* Los parámetros deben ser tipados y validados.
+###  Reglas para Servicios y API
+* Toda lógica de API debe estar en `src/services`, no en los componentes.
+* Se debe manejar errores con `try/catch` y evitar llamadas directas dentro de los componentes.
+* Usar `react-query` `fetch` con `async/await`.
+```tsx
+const fetchData = async (): Promise<DataType[]> => {
+  try {
+    const response = await fetch('https://api.example.com/data');
+    if (!response.ok) {
+      throw new Error('Error fetching data');
+    }
+    return await response.json(); 
+  } catch (error) {
+    console.error(error);
+    return [];
+  }
+};
+```
+### Reglas para Estilos
+* No usar estilos inline a menos que sean condicionales.
+* Preferir `StyleSheet.create` para optimizar rendimiento.
+* No mezclar estilos en el mismo archivo del componente.
+
+```tsx
+import { StyleSheet } from 'react-native';
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  title: {
+    fontSize: 20,
+    fontWeight: 'bold',
+  },
+});
+
+export default styles;
+```
