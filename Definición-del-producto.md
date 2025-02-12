@@ -157,11 +157,22 @@ Adicional a estos queremos mencionar 2 alternativas que encontramos con IA bajo 
 | **15a** | Como usuario del sistema, quiero que la plataforma funcione adecuadamente incluso si un microservicio falla, para evitar interrupciones en el servicio. |
 | **16a** | Como desarrollador o nuevo miembro del equipo, quiero acceder a documentación clara y completa del sistema y la API, para comprender rápidamente su funcionamiento y comenzar a trabajar sin dificultades. |
 
+**Link:** https://github.com/users/JeroZp/projects/3
+
 <hr>
 
 # ✅ Sección 4: Sprint Backlog
 
+Detallar las historias de usuario asignadas para el próximo Sprint (Sprint 1), especificando los criterios de aceptación, el miembro del equipo responsable de la historia, las tareas a completar para lograr las historias de usuario y la estimación del esfuerzo.
+
+**Link:** https://github.com/users/JeroZp/projects/3
+
+<hr>
 
 # 🎨 Sección 5: Prototipos/ Mockups 
 
 Para ver los mockups visítanos en la pagina de la wiki: [Documentación Front‐End](Documentación-Front‐End)
+
+<hr>
+
+# 📊 Sección 6: Test de Usabilidad y Aceptación
