@@ -11,10 +11,22 @@ En este documento describimos los aspectos importantes de las maquetas del proye
 ## Prototipos/ mockups
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/ce20e203-f14e-4646-b8ed-160ee45f570f" width="300">
-  <img src="https://github.com/user-attachments/assets/df11cf77-673e-4c3d-b851-4a8ecd32f7ee" width="300">
-  <img src="https://github.com/user-attachments/assets/ae79c632-b133-422e-b2ed-4221787b3fb2" width="300">
+  <img src="https://github.com/user-attachments/assets/ce20e203-f14e-4646-b8ed-160ee45f570f" width="500">
+  <img src="https://github.com/user-attachments/assets/df11cf77-673e-4c3d-b851-4a8ecd32f7ee" width="500">
 </p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ae79c632-b133-422e-b2ed-4221787b3fb2" width="400">
+  <img src="https://github.com/user-attachments/assets/5cccafee-2c8d-483d-bc3a-b16a3a80c68c" width="400">
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/59cf16a8-b5f1-4762-9bb5-ecd018f3e5ec" width="400">
+  <img src="https://github.com/user-attachments/assets/abb8a590-10e7-4fba-934d-64d07e35d998" width="400">
+</p>
+
+
+
 <p align="center">
   <img src="https://github.com/user-attachments/assets/5cccafee-2c8d-483d-bc3a-b16a3a80c68c" width="300">
   <img src="https://github.com/user-attachments/assets/59cf16a8-b5f1-4762-9bb5-ecd018f3e5ec" width="300">
