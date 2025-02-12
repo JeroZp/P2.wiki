@@ -14,7 +14,7 @@ El prototipo Figma para este proyecto presenta una aplicación móvil dinámica 
 
 ***
 
-_****Registro y login****_
+_****Login y registro****_
 
 Sección donde el usuario ingresa a la aplicación
 
@@ -22,32 +22,68 @@ Sección donde el usuario ingresa a la aplicación
   <img src="https://github.com/user-attachments/assets/ce20e203-f14e-4646-b8ed-160ee45f570f" width="425">
   <img src="https://github.com/user-attachments/assets/df11cf77-673e-4c3d-b851-4a8ecd32f7ee" width="425">
 </p>
+
 <hr>
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/ae79c632-b133-422e-b2ed-4221787b3fb2" width="400">
-  <img src="https://github.com/user-attachments/assets/5cccafee-2c8d-483d-bc3a-b16a3a80c68c" width="400">
-</p>
+_****Home y bienvenida a usuarios****_
+
+Sección donde el usuario conoce un poco de lo que es la comunidad energética y como funciona el aplicativo
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/59cf16a8-b5f1-4762-9bb5-ecd018f3e5ec" width="400">
-  <img src="https://github.com/user-attachments/assets/abb8a590-10e7-4fba-934d-64d07e35d998" width="400">
+  <img src="https://github.com/user-attachments/assets/ae79c632-b133-422e-b2ed-4221787b3fb2" width="500">
 </p>
 
+<hr>
+
+_****Dashboard****_
+
+Sección donde el usuario revisa sus consumos y producciones de energía
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/5cccafee-2c8d-483d-bc3a-b16a3a80c68c" width="425">
+  <img src="https://github.com/user-attachments/assets/59cf16a8-b5f1-4762-9bb5-ecd018f3e5ec" width="425">
+</p>
+
+<hr>
+
+_****Modelo Predictivo****_
+
+Sección donde el usuario obtiene información de las posibles variaciones de la energía en el futuro
 
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/5cccafee-2c8d-483d-bc3a-b16a3a80c68c" width="300">
-  <img src="https://github.com/user-attachments/assets/59cf16a8-b5f1-4762-9bb5-ecd018f3e5ec" width="300">
-  <img src="https://github.com/user-attachments/assets/abb8a590-10e7-4fba-934d-64d07e35d998" width="300">
+  <img src="https://github.com/user-attachments/assets/abb8a590-10e7-4fba-934d-64d07e35d998" width="500">
 </p>
+
+<hr>
+
+_****Almacenamiento de energía****_
+
+Sección donde el usuario recibe información sobre sus reservas de energía
+
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/fd214044-45a7-4e52-86f0-bd6d41e90933" width="300">
-  <img src="https://github.com/user-attachments/assets/245a6736-fea0-4d92-a46f-65c3e4d7a993" width="300">
-  <img src="https://github.com/user-attachments/assets/4a061932-2151-4b50-9368-f17472c240d3" width="300">
+  <img src="https://github.com/user-attachments/assets/fd214044-45a7-4e52-86f0-bd6d41e90933" width="500">
 </p>
+
+<hr>
+
+_****Marketplace de energía****_
+
+Sección donde el usuario compra y vende energía
+
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/080fbaf1-b2b0-407f-aba2-649955150d4b" width="300">
-  <img src="https://github.com/user-attachments/assets/cc2dd98c-18e6-4c25-b387-fcce71ef44a2" width="300">
-  <img src="https://github.com/user-attachments/assets/db1d54d1-c66d-46f1-94d7-0bfc3643fee9" width="300">
+  <img src="https://github.com/user-attachments/assets/245a6736-fea0-4d92-a46f-65c3e4d7a993" width="425">
+  <img src="https://github.com/user-attachments/assets/4a061932-2151-4b50-9368-f17472c240d3" width="425">
+  <img src="https://github.com/user-attachments/assets/080fbaf1-b2b0-407f-aba2-649955150d4b" width="425">
+  <img src="https://github.com/user-attachments/assets/cc2dd98c-18e6-4c25-b387-fcce71ef44a2" width="425">
+</p>
+
+<hr>
+
+_****Perfil****_
+
+Sección donde el usuario revisa a detalle la información de sus datos y su comunidad
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/db1d54d1-c66d-46f1-94d7-0bfc3643fee9" width="500">
 </p>
