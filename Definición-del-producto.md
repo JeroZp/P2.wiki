@@ -48,7 +48,7 @@ Técnicas elegidas para la elaboración y licitación de requisitos:
 
 **Reuniones:** Se utilizará un esquema de reuniones periódicas para informar el avance del desarrollo, corregir problemas o discrepancias entre el requerimiento del usuario y el sistema desarrollado de ser necesario, con el objetivo de orientar toda la solución hacia el correcto cumplimiento y satisfacción del requerimiento.
 
-Para revisar la sesiones puede visitar la pagina de [Pruebas de reuniones](Pruebas de reuniones.md)
+Para revisar la sesiones puede visitar la pagina de [Pruebas de reuniones](Pruebas-de-reuniones)
 
 ## 2.2 Exploración de antecedentes y aplicaciones similares
 **ENEL X**
@@ -164,4 +164,4 @@ Adicional a estos queremos mencionar 2 alternativas que encontramos con IA bajo 
 
 # 🎨 Sección 5: Prototipos/ Mockups 
 
-Para ver los mockups visítanos en: 
+Para ver los mockups visítanos en la pagina de la wiki 
