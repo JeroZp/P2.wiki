@@ -19,8 +19,8 @@ _****Registro y login****_
 Sección donde el usuario ingresa a la aplicación
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/ce20e203-f14e-4646-b8ed-160ee45f570f" width="450">
-  <img src="https://github.com/user-attachments/assets/df11cf77-673e-4c3d-b851-4a8ecd32f7ee" width="450">
+  <img src="https://github.com/user-attachments/assets/ce20e203-f14e-4646-b8ed-160ee45f570f" width="425">
+  <img src="https://github.com/user-attachments/assets/df11cf77-673e-4c3d-b851-4a8ecd32f7ee" width="425">
 </p>
 <hr>
 
