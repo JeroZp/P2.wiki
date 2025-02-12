@@ -24,7 +24,7 @@ SCRUM Máster)
 
 </div>
 
-## _1.3 _Público objetivo y contexto
+## _1.3_ Público objetivo y contexto
 
 Nuestra plataforma es sistema energético dirigido a empresas y comunidades, permitiéndoles monitorear en tiempo real su consumo de energía. A través de esta funcionalidad, los usuarios pueden optimizar el uso de sus recursos, reduciendo costos y mejorando la eficiencia energética.
 
@@ -35,7 +35,16 @@ Además, el sistema está diseñado para evolucionar hacia un Marketplace de ene
 
 ## _1.5_ Glosario de términos 
 
-Visita nuestra pagina de [Glosario de términos](Nombre-de-la-Página)
+Visita nuestra pagina de [Glosario de términos](https://github.com/JeroZp/P2.wiki.git)
  
-
 <hr>
+
+# 🔍 Sección 2: Determinación de Necesidades
+
+Técnicas elegidas para la elaboración y licitación de requisitos:
+
+**Entrevistas:** Las entrevistas son reuniones que pueden ser virtuales o presenciales, donde se realizan una serie de preguntas para obtener las respuestas correspondientes en el contexto de un dominio de problema específico para tender los requisitos funcionales y no funcionales del sistema a través de historias de usuarios.
+
+**Reuniones:** Se utilizará un esquema de reuniones periódicas para informar el avance del desarrollo, corregir problemas o discrepancias entre el requerimiento del usuario y el sistema desarrollado de ser necesario, con el objetivo de orientar toda la solución hacia el correcto cumplimiento y satisfacción del requerimiento.
+
+Para revisar la sesiones puede visitar la pagina de [Glosario de términos](https://github.com/JeroZp/P2.wiki.git)
