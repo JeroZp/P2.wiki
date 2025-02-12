@@ -164,4 +164,4 @@ Adicional a estos queremos mencionar 2 alternativas que encontramos con IA bajo 
 
 # 🎨 Sección 5: Prototipos/ Mockups 
 
-Para ver los mockups visítanos en la pagina de la wiki 
+Para ver los mockups visítanos en la pagina de la wiki: [Documentación Front‐End](Documentación-Front‐End)
