@@ -32,6 +32,7 @@ Además, el sistema está diseñado para evolucionar hacia un Marketplace de ene
 
 ## _1.4_ Descripción del proceso de interacción
 
+![flujo (1)](https://github.com/user-attachments/assets/fbed2384-e2ab-4caa-a294-76a14e216d64)
 
 ## _1.5_ Glosario de términos 
 
