@@ -157,6 +157,7 @@ Adicional a estos queremos mencionar 2 alternativas que encontramos con IA bajo 
 | **15a** | Como usuario del sistema, quiero que la plataforma funcione adecuadamente incluso si un microservicio falla, para evitar interrupciones en el servicio. |
 | **16a** | Como desarrollador o nuevo miembro del equipo, quiero acceder a documentación clara y completa del sistema y la API, para comprender rápidamente su funcionamiento y comenzar a trabajar sin dificultades. |
 
+Todo en el Prioritized Backlog
 **Link:** https://github.com/users/JeroZp/projects/3
 
 <hr>
