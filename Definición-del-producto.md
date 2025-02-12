@@ -105,3 +105,62 @@ Adicional a estos queremos mencionar 2 alternativas que encontramos con IA bajo 
 | Rendimiento | Limitada por la infraestructura | Alta eficiencia en transacciones peer to peer  |
 
 <hr>
+
+# 🗺 Sección 3: User Story Mapping y Backlog del producto
+
+# Sección 3. User story mapping y backlog del producto
+
+## 3.1 Story mapping
+
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/8b5c8548-5235-48fd-b3f8-d41518121cd6" width="1000">
+</p>
+
+**Link:** https://miro.com/welcomeonboard/NFpWemgxSmsvMUI4ak9XUjJoNWE0WlVFditncGkvWC9jV0VKSzl2dnNiVmp3THpwS1ROZFFBUHFDNjRIaWxZMTcwV3hSREpJdE9QT040T3ZvWFJ3Um00TTNLakUwd0VFRkE2T0NBWk5CUXpEamVJc1Z2RlFzK1hmTlJ2SDRCMXFnbHpza3F6REdEcmNpNEFOMmJXWXBBPT0hdjE=?share_link_id=355807133262
+
+***
+
+## 3.2 Backlog del producto
+
+
+### 📌 Historias de Usuario - Requisitos Funcionales
+
+| **ID** | **Historia de Usuario** |
+|--------|-------------------------|
+| **1a** | Como usuario final, deseo poder iniciar sesión en mi aplicación móvil para gestionar mis consumos y producción energética de manera personalizada. |
+| **1b** | Como usuario final, deseo poder registrarme en el sistema desde mi aplicación móvil para comenzar a monitorear mis datos energéticos. |
+| **2a** | Como usuario final, quiero observar mis consumos energéticos desglosados por días y horas para identificar patrones y ahorrar energía. |
+| **2b** | Como usuario final, quiero tener gráficos interactivos que muestren mi consumo energético mensual, para entender mejor mis gastos y optimizarlos. |
+| **3a** | Como usuario final, deseo poder monitorear la producción energética diaria y semanal para asegurarme de que estoy generando suficiente energía. |
+| **3b** | Como usuario final, quiero visualizar tendencias en mi producción energética para anticipar posibles fluctuaciones y planificar mi consumo. |
+| **4a** | Como usuario final, quiero acceder a la analítica de mis consumos energéticos, incluyendo predicciones para los próximos días, para tomar decisiones informadas. |
+| **4b** | Como usuario final, quiero analizar la eficiencia de mi producción energética con recomendaciones basadas en mis datos históricos para mejorar mi rendimiento. |
+| **4c** | Como usuario final, quiero obtener análisis que comparen mi consumo real con las predicciones de consumo y generación, para identificar tendencias y tomar decisiones informadas. |
+| **5a** | Como usuario final, quiero establecer y modificar límites de consumo máximo de energía, para evitar penalizaciones y optimizar mi uso energético. |
+| **6a** | Como usuario final, quiero crear y gestionar ofertas para vender mi energía excedente, con el fin de aprovechar al máximo la energía que genero y no consumo. |
+| **7a** | Como usuario final, quiero explorar y evaluar ofertas de energía disponibles en el mercado, para comprar energía adicional cuando la necesite al mejor precio. |
+| **8a** | Como usuario final, quiero comprar y vender energía a través de contratos inteligentes, para garantizar que las transacciones sean seguras, rápidas y confiables. |
+| **9a** | Como usuario final, quiero recibir alertas en tiempo real cuando mi generación de energía sea baja, mi consumo sea alto y haya transacciones relacionadas con mi energía, para tomar acciones oportunas y evitar problemas energéticos. |
+| **10a** | Como usuario registrado, quiero iniciar sesión y gestionar mi perfil, para personalizar mis datos y ajustar configuraciones según mis necesidades. |
+
+
+### 📌 Historias de Usuario - Requisitos No Funcionales
+
+| **ID** | **Historia de Usuario** |
+|--------|-------------------------|
+| **11a** | Como usuario final, quiero que todos mis datos sean almacenados y transmitidos de manera encriptada, para proteger mi información personal y financiera contra accesos no autorizados. |
+| **12a** | Como administrador del sistema, quiero que la aplicación sea completamente escalable y siempre disponible, para garantizar un servicio confiable, incluso con un gran número de usuarios. |
+| **13a** | Como usuario del sistema, quiero que las consultas de datos y análisis sean rápidas y eficientes, para acceder a la información en tiempo real sin demoras. |
+| **14a** | Como usuario del sistema, quiero que los errores sean manejados correctamente con mensajes claros y específicos, para saber cómo resolverlos o reportarlos. |
+| **15a** | Como usuario del sistema, quiero que la plataforma funcione adecuadamente incluso si un microservicio falla, para evitar interrupciones en el servicio. |
+| **16a** | Como desarrollador o nuevo miembro del equipo, quiero acceder a documentación clara y completa del sistema y la API, para comprender rápidamente su funcionamiento y comenzar a trabajar sin dificultades. |
+
+<hr>
+
+# ✅ Sección 4: Sprint Backlog
+
+
+# 🎨 Sección 5: Prototipos/ Mockups 
+
+Para ver los mockups visítanos en: 
