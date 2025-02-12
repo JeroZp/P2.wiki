@@ -7,7 +7,7 @@ En este documento describimos los aspectos importantes de las maquetas del proye
 **🌐 Link del prototipo:** https://www.figma.com/proto/9MBZlRFlehHSyywOP2puTZ/p2?node-id=1-2&t=Il9sJRRfpSAO4kkF-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A2&show-proto-sidebar=1
 
 
-# Prototipos/ mockups
+# 🚀 Prototipos/ mockups
 ### Descripción general:
 
 El prototipo Figma para este proyecto presenta una aplicación móvil dinámica que prioriza la experiencia del usuario, la facilidad de navegación y la presentación clara del contenido de manera simple. Las maquetas incluyen varias secciones clave, como:
@@ -90,14 +90,30 @@ Sección donde el usuario revisa a detalle la información de sus datos y su com
 
 <hr>
 
-# Sección de paleta de colores para desarrollo Front-End
+# 🎨 Sección de paleta de colores para desarrollo Front-End
 
-| Sección  | Paleta  |
-|------------|------------|
-| Login y registro     |   ![Paleta de Colores](https://github.com/user-attachments/assets/5e1ffc93-546a-478b-a8bc-7da3ab5d03be)|
-| Fila 2     | Dato 2     |
-| Fila 3     | Dato 3     |
-| Fila 4     | Dato 4     |
-| Fila 5     | Dato 5     |
-| Fila 6     | Dato 6     |
-| Fila 7     | Dato 7     |
+<div align="center">
+<img src="https://github.com/user-attachments/assets/19aa6763-f994-4bed-83a4-e6e9759eb54a" width="300">
+</div>
+
+## 🌍 Motivo de la Selección de los Colores
+
+🟢 Colores Verdes (#1E8449, #6FCF97) – Sostenibilidad y Energía Limpia
+
+<br>
+
+🔵 Colores Azules (#3498DB, #1F4E78, #AED6F1) – Tecnología y Confianza
+
+<br>
+
+🟠 Colores Cálidos (#D35400, #FAD7A0, #F1C40F) – Dinamismo y Economía
+
+<br>
+
+⚪ Fondo Neutro (#F6F5F5) – Legibilidad y Minimalismo
+
+<hr>
+
+# 💡 Conclusión:
+
+El proyecto GRID se ha desarrollado con un enfoque centrado en la experiencia del usuario, priorizando la navegación intuitiva y la claridad en la presentación de la información. A través de los prototipos en Figma, se han diseñado interfaces que permiten a los usuarios gestionar de manera eficiente su consumo y producción de energía, facilitando la interacción con la comunidad energética.
