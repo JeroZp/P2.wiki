@@ -20,8 +20,8 @@ El alcance funcional de la aplicación incluirá:
 
 * ## Vista lógica - Diagrama de clases de diseño
 ![image](https://github.com/user-attachments/assets/3ccfb4df-4a83-4e61-8cd1-b63130667aec)
-* Vista lógica - Diagrama entidad - relación
+* ## Vista lógica - Diagrama entidad - relación
 ![image](https://github.com/user-attachments/assets/edc1a483-69b3-40e8-83d7-f99048775bcf)
-* Vista física - Modelo de arquitectura
+* ## Vista física - Modelo de arquitectura
 ![image](https://github.com/user-attachments/assets/27a28793-d7fe-4734-af20-950ca9376674)
 
