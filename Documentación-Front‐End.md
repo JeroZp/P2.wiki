@@ -87,3 +87,17 @@ Sección donde el usuario revisa a detalle la información de sus datos y su com
 <p align="center">
   <img src="https://github.com/user-attachments/assets/db1d54d1-c66d-46f1-94d7-0bfc3643fee9" width="500">
 </p>
+
+<hr>
+
+# Sección de paleta de colores para desarrollo Front-End
+
+| Sección  | Paleta  |
+|------------|------------|
+| Login y registro     |   ![Paleta de Colores](https://github.com/user-attachments/assets/5e1ffc93-546a-478b-a8bc-7da3ab5d03be)|
+| Fila 2     | Dato 2     |
+| Fila 3     | Dato 3     |
+| Fila 4     | Dato 4     |
+| Fila 5     | Dato 5     |
+| Fila 6     | Dato 6     |
+| Fila 7     | Dato 7     |
