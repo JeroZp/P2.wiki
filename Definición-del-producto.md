@@ -48,3 +48,60 @@ Técnicas elegidas para la elaboración y licitación de requisitos:
 **Reuniones:** Se utilizará un esquema de reuniones periódicas para informar el avance del desarrollo, corregir problemas o discrepancias entre el requerimiento del usuario y el sistema desarrollado de ser necesario, con el objetivo de orientar toda la solución hacia el correcto cumplimiento y satisfacción del requerimiento.
 
 Para revisar la sesiones puede visitar la pagina de [Pruebas de reuniones](https://github.com/JeroZp/P2.wiki.git)
+
+## 2.2 Exploración de antecedentes y aplicaciones similares
+**ENEL X**
+Lo que diferencia a Enel X de nuestro sistema es que se especializa solo en la parte de monitoreo de energía en tiempo real y está ubicado en Argentina.
+
+**Link:** https://www.enelx.com/ar/es/empresas/plataformas-de-gestion/Monitoreo-en-tiempo-real
+
+### Capturas de Pantalla
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ac35d1d2-a93c-4366-b443-b28a7034dbd0" width="300">
+  <img src="https://github.com/user-attachments/assets/eb0556ff-6a90-4c0d-a337-73de8e530e96" width="300">
+  <img src="https://github.com/user-attachments/assets/232ae6e0-b8d4-4149-81cb-bef6b8791c51" width="300">
+</p>
+
+<hr>
+
+**TuOnda**
+El factor diferencial de tuOnda con respecto anuestro proyecto es que este se especializa en la venta de energía pero a grandes empresas como lo son EPM, Cens, Energía de Pereira y ElectroHuila, entre otras.
+
+**Link:** https://tuonda.com.co/
+
+#### Capturas de Pantalla
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/59bb3bea-5dbf-4b79-9a57-125925268a57" width="300">
+  <img src="https://github.com/user-attachments/assets/4c952347-7a7d-4f1a-bcb3-b4d87f296832" width="300">
+</p>
+
+<hr>
+
+**EPM**
+EPM tiene un apartado dentro de su empresa de venta de energía a las personas del común, sin embargo este se diferencia de nuestro sistema porque el de EPM funciona con energía solar y es como un canje de cierta parte de energía eléctrica con energía solar y a cambio de ciertos beneficios.
+
+**Link:** https://www.epm.com.co/clientesyusuarios/energia/tipos-de-energia/energia-solar/venta-de-energia-solar.html#
+
+#### Capturas de Pantalla
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b16859fc-c92a-4710-ab5e-4c241f3845c2" width="300">
+  <img src="https://github.com/user-attachments/assets/01e55c60-10c7-4d9b-8210-f903b7daa2fd" width="300">
+</p>
+
+<hr>
+
+Adicional a estos queremos mencionar 2 alternativas que encontramos con IA bajo la estructura vista en la clase #3
+
+| Criterios | EnergyMarket  | Power2Peer |
+|--|--|--|
+| Funcionalidad | Actua como un Marketplace de energia |Comercialización de energía asegurada por blockchain  |
+| UX | Sencilla enfocada en facilidad de uso | Sencilla y poco intuitiva |
+| Tecnologías | No información | JavaScript, Solidity, React Native, Truffle y Blockchain de SDN |
+| Modelos de negocio | Marketplace de energía basado en oferta y demanda |Transacciones directas entre productores y consumidores|
+| Seguridad | No información|Seguridad en blockchaikn, con registros inmutables y encriptación avanzada|
+| Rendimiento | Limitada por la infraestructura | Alta eficiencia en transacciones peer to peer  |
+
+<hr>
