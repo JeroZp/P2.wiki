@@ -109,8 +109,6 @@ Adicional a estos queremos mencionar 2 alternativas que encontramos con IA bajo 
 
 # 🗺 Sección 3: User Story Mapping y Backlog del producto
 
-# Sección 3. User story mapping y backlog del producto
-
 ## _3.1_ Story mapping
 
 
