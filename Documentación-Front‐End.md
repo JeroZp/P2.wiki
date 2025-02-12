@@ -2,18 +2,27 @@
 
 En este documento describimos los aspectos importantes de las maquetas del proyecto, enfocándonos en los elementos de diseño, los detalles de la interfaz de usuario (UI) y el desarrollo front-end para crear el proyecto. Las maquetas de Figma sirven como base para esta documentación.
  
-<hr>
+<br>
 
 **🌐 Link del prototipo:** https://www.figma.com/proto/9MBZlRFlehHSyywOP2puTZ/p2?node-id=1-2&t=Il9sJRRfpSAO4kkF-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A2&show-proto-sidebar=1
 
-<hr>
 
-## Prototipos/ mockups
+# Prototipos/ mockups
+### Descripción general:
+
+El prototipo Figma para este proyecto presenta una aplicación móvil dinámica que prioriza la experiencia del usuario, la facilidad de navegación y la presentación clara del contenido de manera simple. Las maquetas incluyen varias secciones clave, como:
+
+***
+
+_****Registro y login****_
+
+Sección donde el usuario ingresa a la aplicación
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/ce20e203-f14e-4646-b8ed-160ee45f570f" width="500">
-  <img src="https://github.com/user-attachments/assets/df11cf77-673e-4c3d-b851-4a8ecd32f7ee" width="500">
+  <img src="https://github.com/user-attachments/assets/ce20e203-f14e-4646-b8ed-160ee45f570f" width="400">
+  <img src="https://github.com/user-attachments/assets/df11cf77-673e-4c3d-b851-4a8ecd32f7ee" width="400">
 </p>
+<hr>
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/ae79c632-b133-422e-b2ed-4221787b3fb2" width="400">
