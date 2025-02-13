@@ -176,3 +176,8 @@ Para ver los mockups visítanos en la pagina de la wiki: [Documentación Front�
 <hr>
 
 # 📊 Sección 6: Test de Usabilidad y Aceptación
+
+![1](https://github.com/user-attachments/assets/2f0e2a73-8d70-4233-8f74-21815effaf6b)
+![2](https://github.com/user-attachments/assets/9ed2b1b0-25b3-4554-81a5-4ba8345e1c92)
+![3](https://github.com/user-attachments/assets/a3533379-2703-4a9f-9dcd-d3e96fa34b1e)
+
