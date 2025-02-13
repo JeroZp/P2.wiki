@@ -34,6 +34,8 @@ _**4.	Energía Almacenada:**_ La aplicación incluirá un módulo para monitorea
 
 </div>
 
+https://lucid.app/lucidchart/52138e93-535e-461a-af1c-7a30414be137/edit?viewport_loc=-73%2C12%2C1943%2C899%2CHWEp-vi-RSFO&invitationId=inv_b9bfc424-372b-409d-bd7f-12387f188f49
+
 ## Vista lógica - Diagrama entidad - relación
 
 <div align="center">
@@ -49,6 +51,8 @@ _**4.	Energía Almacenada:**_ La aplicación incluirá un módulo para monitorea
 ![image](https://github.com/user-attachments/assets/27a28793-d7fe-4734-af20-950ca9376674)
 
 </div>
+
+https://lucid.app/lucidchart/a28d7e65-e6a4-4913-b59c-8dd962c45fc2/edit?invitationId=inv_b380e64f-9526-4b29-8417-bfdcce3d8b14
 
 # 📝 Guía de Estilo de Programación para React Native con Expo
 ## General
