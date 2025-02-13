@@ -38,7 +38,7 @@ _**4.	Energía Almacenada:**_ La aplicación incluirá un módulo para monitorea
 
 <div align="center">
 
-![image](https://github.com/user-attachments/assets/edc1a483-69b3-40e8-83d7-f99048775bcf)
+![image](https://github.com/user-attachments/assets/1957a1d1-fc17-4248-98f4-63637c4b7c2d)
 
 </div>
 
