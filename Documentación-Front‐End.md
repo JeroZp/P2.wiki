@@ -93,24 +93,54 @@ Sección donde el usuario revisa a detalle la información de sus datos y su com
 # 🎨 Sección de paleta de colores para desarrollo Front-End
 
 <div align="center">
-<img src="https://github.com/user-attachments/assets/19aa6763-f994-4bed-83a4-e6e9759eb54a" width="300">
+<img src="https://github.com/user-attachments/assets/b3899443-cd2e-4776-919b-bd2ebac8fc15" >
 </div>
 
 ## 🌍 Motivo de la Selección de los Colores
 
-🟢 Colores Verdes (#1E8449, #6FCF97) – Sostenibilidad y Energía Limpia
+🟡 Colores Amarillos (#EFD306) – Representan energía, optimismo y visibilidad.
+
+<br> 
+
+🟢 Colores Verdes (#006600) – Simbolizan sostenibilidad, equilibrio y eficiencia energética. 
 
 <br>
 
-🔵 Colores Azules (#3498DB, #1F4E78, #AED6F1) – Tecnología y Confianza
+🔵 Colores Azules (#000066) – Evocan tecnología, confianza y estabilidad. 
 
 <br>
 
-🟠 Colores Cálidos (#D35400, #FAD7A0, #F1C40F) – Dinamismo y Economía
+🟣 Colores Morados (#9E81E2) – Representan innovación, transformación digital y análisis avanzado. 
 
 <br>
 
-⚪ Fondo Neutro (#F6F5F5) – Legibilidad y Minimalismo
+🟠 Colores Naranjas (#F9751C) – Reflejan dinamismo, acción y transacciones comerciales. 
+
+<br>
+
+🔴 Colores Rojos (#9E080F) – Indican alertas, riesgos o estados críticos. 
+
+<br>
+
+⚪ Fondo Neutro (#F6F5F5) – Favorece la legibilidad, el minimalismo y el contraste con los colores principales. 
+
+
+
+<hr>
+
+# 🔤 Tipografía 
+
+### Logo: XIROD
+
+<p align="center">
+   <img src="https://github.com/user-attachments/assets/4cc18ce7-3507-4b61-aaee-52a12dde4172" width="500">
+</p>
+
+### Texto: ROBOTO
+
+<p align="center">
+   <img src="https://github.com/user-attachments/assets/13495780-5307-4408-8eca-fe5d6387d8cb" width="500">
+</p>
 
 <hr>
 
