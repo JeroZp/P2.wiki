@@ -86,7 +86,7 @@ Nuestra plataforma ofrece una solución innovadora que permite a los usuarios op
 * **Fase de madurez:** Escalabilidad y diversificación de servicios.
 
 # 5. Implementación
-## 5.1 Cronograma(meses)
+## 5.1 Cronograma (meses)
 * **1-3:** Desarrollo de MVP con monitoreo y visualización de datos.
 * **4-6:** Implementación de modelos predictivos y optimización de interfaz.
 * **7-12:** Desarrollo del Marketplace energético y estrategias de captación de usuarios.
