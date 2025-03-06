@@ -1,1 +1,118 @@
-mmmmm
+# 1. Resumen Ejecutivo
+## 1.1 Descripción del Negocio
+Este proyecto busca desarrollar una plataforma móvil innovadora para la gestión, monitoreo, compra y venta de energía dentro de comunidades energéticas. La plataforma optimiza el consumo y maximiza ingresos mediante herramientas avanzadas de análisis y datos en tiempo real. Su objetivo es permitir una interacción intuitiva con los recursos energéticos, ayudando a empresas y comunidades a tomar decisiones informadas sobre su consumo y comercialización de energía.
+
+## 1.2 Equipo de Gestión
+*Samuel Acosta Aristizábal:* Como UI/UX Designer y desarrollador dentro del proyecto 
+*Jerónimo Perez Baquero:* Como arquitecto y tester
+*Juan Jose Gabriel Cañon:* Como desarrollador
+*Katherin Nathalia Allin Murillo:* Como analista
+El equipo combina habilidades en desarrollo, arquitectura de software, análisis de datos y experiencia de usuario, lo que garantiza un desarrollo eficiente y orientado a la experiencia del usuario.
+
+## 1.3 Servicios
+Visualización de Consumo y Producción: Datos en tiempo real e históricos con gráficos interactivos.
+*Modelos Predictivos:* Algoritmos de machine learning para optimizar el consumo y la producción energética.
+*Mercado Energético:* Compra y venta de energía con precios dinámicos y recomendaciones inteligentes.
+*Gestión de Energía Almacenada:* Monitoreo del estado de carga y capacidad de almacenamiento energético.
+
+## 1.4 Mercado Objetivo
+Empresas y comunidades energéticas que buscan monitorear y optimizar su consumo, reducir costos y comercializar sus excedentes energéticos.
+
+## 1.5 Competencia
+Existen plataformas similares en el mercado, pero esta solución se diferencia porque mezcla el uso de Machine Learning para predicciones precisas, marketplace de energía con modelos de optimización de precios e interfaz moderna pero en las plataformas similares que hay en el mercado ofrecen estas características por separado o no tan especificas como lo hacemos nosotros.
+
+## 1.6 Objetivos a Corto y Largo Plazo
+### Corto plazo: 
+o	Desarrollo y lanzamiento de la aplicación con funcionalidades básicas de monitoreo y predicción.
+o	Validación del modelo de negocio con usuarios iniciales.
+o	Implementación de estrategias de captación de clientes.
+### Largo plazo: 
+•	Expansión de la plataforma con la integración del módulo de Marketplace de energía.
+•	Ampliación de la base de usuarios y consolidación en el mercado.
+•	Desarrollo de nuevas funcionalidades basadas en necesidades emergentes del sector.
+
+# 2. Descripción del Negocio
+## 2.1 Historia y Antecedentes
+Inicialmente y por autoría de un grupo de otro curso se desarrolló una página web para visualizar información energética, pero surgió la necesidad de una solución móvil más interactiva y con funcionalidades más avanzadas lo cual llevó el proyecto a la evolución hacia la actual plataforma que se está desarrollando y con diversas funcionalidades más afines con el mercado actual.
+
+## 2.2 Misión y Visión
+*Misión:* Proporcionar una solución innovadora y accesible para optimizar el consumo de energía en comunidades y empresas, promoviendo el uso eficiente de los recursos energéticos y facilitando la transición hacia un modelo energético descentralizado y sostenible.
+
+*Visión:* Convertirnos en la principal plataforma de intercambio y optimización de energía a nivel regional, ofreciendo herramientas tecnológicas avanzadas que permitan a los usuarios tomar el control de su consumo y producción energética, promoviendo la sostenibilidad y la eficiencia.
+
+## 2.3 Valores
+•	Sostenibilidad
+•	Innovación
+•	Accesibilidad
+•	Transparencia
+•	Eficiencia.
+
+# 3. Análisis del Mercado
+## 3.1 Investigación de Mercado
+El sector energético está en constante evolución con un crecimiento de soluciones descentralizadas y mercados energéticos digitales. Estudios recientes indican un aumento en la adopción de plataformas digitales para la gestión de energía, impulsado por la necesidad de optimización de costos y el auge de las energías renovables. Además, las políticas gubernamentales están favoreciendo la implementación de tecnologías de gestión energética, lo que abre oportunidades significativas para soluciones innovadoras como la nuestra.
+
+## 3.2 Segmentación del Mercado
+Empresas que buscan reducir costos energéticos y comunidades con consumos energéticos bajos o altos.
+
+## 3.3 Clientes Objetivo
+Usuarios con interés en gestión eficiente de energía, incluyendo PYMEs, industrias y comunidades en general.
+
+## 3.4 Análisis de Competencia
+Hemos identificado diversas soluciones en el mercado enfocadas en la gestión energética, pero pocas integran un modelo de mercado energético con predicción basada en inteligencia artificial.
+*Fortalezas:*
+o	Integración de mercado energético, machine learning y una interfaz intuitiva.
+o	Plataforma móvil que permite monitoreo en tiempo real y decisiones ágiles.
+o	Automatización en la optimización de consumo y comercialización de energía.
+*Debilidades:*
+o	Adaptación a regulaciones energéticas de diferentes regiones.
+o	Necesidad de robustecer la base de usuarios para generar suficiente liquidez en el mercado energético.
+
+# 4. Producto o Servicio
+## 4.1 Descripción del Producto/Servicio
+Nuestra aplicación móvil ofrece una plataforma centralizada para la gestión energética. A través de una interfaz intuitiva y herramientas avanzadas, los usuarios podrán:
+•	Monitorear en tiempo real su consumo y producción de energía mediante gráficos interactivos.
+•	Utilizar modelos predictivos para estimar su consumo y optimizar recursos.
+•	Participar en un mercado energético digital, comprando y vendiendo excedentes de energía.
+•	Gestionar energía almacenada, optimizando su uso y evitando desperdicios.
+A largo plazo se quiere que el sistema cuente con notificaciones, recomendaciones basadas en patrones de consumo.
+
+## 4.2 Propuesta de Valor
+Nuestra plataforma ofrece una solución innovadora que permite a los usuarios optimizar su consumo energético y maximizar ingresos mediante herramientas tecnológicas avanzadas. Su integración de modelos predictivos y un mercado digital lo diferencia de otras soluciones existentes.
+
+## 4.3 Ciclo de Vida del Producto
+•	*Fase de desarrollo:* Creación del MVP con funcionalidades básicas.
+•	*Fase de lanzamiento:* Implementación de módulos predictivos y pruebas piloto con usuarios.
+•	*Fase de expansión:* Integración del Marketplace de energía y crecimiento de la comunidad de usuarios.
+•	*Fase de madurez:* Escalabilidad y diversificación de servicios.
+
+# 5. Implementación
+## 5.1 Cronograma(meses)
+•	*1-3:* Desarrollo de MVP con monitoreo y visualización de datos.
+•	*4-6:* Implementación de modelos predictivos y optimización de interfaz.
+•	*7-12:* Desarrollo del Marketplace energético y estrategias de captación de usuarios.
+•	*13-18:* Expansión del mercado y consolidación en la industria.
+
+## 5.2 Hitos Clave
+•       MVP funcional.
+•       Pruebas piloto con clientes iniciales.
+•       Implementación de modelos predictivos.
+
+## 5.3 Recursos Necesarios
+•       Infraestructura cloud para almacenamiento y procesamiento.
+•       Desarrollo continuo y soporte técnico.
+
+# 6. Riesgos y Contingencias
+## 6.1 Análisis de Riesgos
+El proyecto enfrenta varios riesgos clave:
+*Riesgo regulatorio:* Cambios en normativas pueden afectar la operación de la plataforma si llega a expandirse en distintas regiones.
+*Riesgo técnico:* Integración de múltiples fuentes de datos en tiempo real puede generar desafíos en estabilidad y escalabilidad.
+*Riesgo de adopción:* La captación de usuarios iniciales es clave para que el mercado energético funcione adecuadamente.
+*Riesgo financiero:* Requiere inversión continua para desarrollo y mantenimiento en el futuro que el equipo actual ya no tenga el proyecto.
+
+## 6.2 Estrategias de Contingencia
+•       Colaboración con expertos legales para cumplir regulaciones.
+•       Uso de tecnologías escalables para garantizar rendimiento.
+•       Estrategias de adquisición de usuarios a través de incentivos y alianzas estratégicas, por ejemplo sobre la mesa en primeras conversaciones se 
+        puso la idea de mucho mas adelante crear dentro de la aplicación juegos o dinámicas que incentiven a el usuario a permanecer dentro de la 
+        plataforma
+
