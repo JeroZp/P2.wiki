@@ -86,11 +86,12 @@ Nuestra plataforma ofrece una solución innovadora que permite a los usuarios op
 * **Fase de madurez:** Escalabilidad y diversificación de servicios.
 
 # 5. Implementación
-## 5.1 Cronograma (meses)
-* **1-3:** Desarrollo de MVP con monitoreo y visualización de datos.
-* **4-6:** Implementación de modelos predictivos y optimización de interfaz.
-* **7-12:** Desarrollo del Marketplace energético y estrategias de captación de usuarios.
-* **13-18:** Expansión del mercado y consolidación en la industria.
+## 5.1 Cronograma (Semanas)
+* **1-4:** Acogimiento del proyecto y conexión con los avances previos realizados dentro de este
+* **4-8:** Desarrollo de App Móvil con visualización de datos.
+* **8-13:** Implementación de modelos predictivos y optimización de interfaz.
+* **13-16:** Desarrollo del Marketplace energético y estrategias de captación de usuarios.
+* **16-17:** Lanzamiento de la App Móvil con todos los procesos integrados.
 
 ## 5.2 Hitos Clave
 * MVP funcional.
