@@ -10,10 +10,10 @@ Este proyecto busca desarrollar una plataforma móvil innovadora para la gestió
 El equipo combina habilidades en desarrollo, arquitectura de software, análisis de datos y experiencia de usuario, lo que garantiza un desarrollo eficiente y orientado a la experiencia del usuario.
 
 ## 1.3 Servicios
-Visualización de Consumo y Producción: Datos en tiempo real e históricos con gráficos interactivos.
-**Modelos Predictivos:** Algoritmos de machine learning para optimizar el consumo y la producción energética.
-**Mercado Energético:** Compra y venta de energía con precios dinámicos y recomendaciones inteligentes.
-**Gestión de Energía Almacenada:** Monitoreo del estado de carga y capacidad de almacenamiento energético.
+* **Visualización de Consumo y Producción:** Datos en tiempo real e históricos con gráficos interactivos.
+* **Modelos Predictivos:** Algoritmos de machine learning para optimizar el consumo y la producción energética.
+* **Mercado Energético:** Compra y venta de energía con precios dinámicos y recomendaciones inteligentes.
+* **Gestión de Energía Almacenada:** Monitoreo del estado de carga y capacidad de almacenamiento energético.
 
 ## 1.4 Mercado Objetivo
 Empresas y comunidades energéticas que buscan monitorear y optimizar su consumo, reducir costos y comercializar sus excedentes energéticos.
