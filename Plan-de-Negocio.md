@@ -3,10 +3,10 @@
 Este proyecto busca desarrollar una plataforma móvil innovadora para la gestión, monitoreo, compra y venta de energía dentro de comunidades energéticas. La plataforma optimiza el consumo y maximiza ingresos mediante herramientas avanzadas de análisis y datos en tiempo real. Su objetivo es permitir una interacción intuitiva con los recursos energéticos, ayudando a empresas y comunidades a tomar decisiones informadas sobre su consumo y comercialización de energía.
 
 ## 1.2 Equipo de Gestión
-**Samuel Acosta Aristizábal:** Como UI/UX Designer y desarrollador dentro del proyecto 
-**Jerónimo Perez Baquero:** Como arquitecto y tester
-**Juan Jose Gabriel Cañon:** Como desarrollador
-**Katherin Nathalia Allin Murillo:** Como analista
+* **Samuel Acosta Aristizábal:** Desempeña el rol de UI/UX Designer y desarrollador en este proyecto con experiencia y habilidades en frontend y como líder de negocio  
+* **Jerónimo Perez Baquero:** Desempeña el rol de arquitecto y tester en este proyecto y tiene habilidades notorias en banckend y pensamiento crítico
+* **Juan Jose Gabriel Cañon:** Desempeñando el rol de desarrollador dentro del proyecto y con experiencia previa en backend, data science y leading
+* **Katherin Nathalia Allin Murillo:** Desempeña el rol de analista en este proyecto y cuenta con habilidades en análisis de datos y diseño
 El equipo combina habilidades en desarrollo, arquitectura de software, análisis de datos y experiencia de usuario, lo que garantiza un desarrollo eficiente y orientado a la experiencia del usuario.
 
 ## 1.3 Servicios
