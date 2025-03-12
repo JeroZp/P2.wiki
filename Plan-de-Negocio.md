@@ -59,6 +59,7 @@ Usuarios con interés en gestión eficiente de energía, incluyendo PYMEs, indus
 
 ## 3.4 Análisis de Competencia
 Hemos identificado diversas soluciones en el mercado enfocadas en la gestión energética, pero pocas integran un modelo de mercado energético con predicción basada en inteligencia artificial.
+
 **Fortalezas:**
 * Integración de mercado energético, machine learning y una interfaz intuitiva.
 * Plataforma móvil que permite monitoreo en tiempo real y decisiones ágiles.
