@@ -64,6 +64,7 @@ Hemos identificado diversas soluciones en el mercado enfocadas en la gestión en
 * Integración de mercado energético, machine learning y una interfaz intuitiva.
 * Plataforma móvil que permite monitoreo en tiempo real y decisiones ágiles.
 * Automatización en la optimización de consumo y comercialización de energía.
+
 **Debilidades:**
 * Adaptación a regulaciones energéticas de diferentes regiones.
 * Necesidad de robustecer la base de usuarios para generar suficiente liquidez en el mercado energético.
