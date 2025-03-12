@@ -105,10 +105,10 @@ Nuestra plataforma ofrece una solución innovadora que permite a los usuarios op
 # 6. Riesgos y Contingencias
 ## 6.1 Análisis de Riesgos
 El proyecto enfrenta varios riesgos clave:
-**Riesgo regulatorio:** Cambios en normativas pueden afectar la operación de la plataforma si llega a expandirse en distintas regiones.
-**Riesgo técnico:** Integración de múltiples fuentes de datos en tiempo real puede generar desafíos en estabilidad y escalabilidad.
-**Riesgo de adopción:** La captación de usuarios iniciales es clave para que el mercado energético funcione adecuadamente.
-**Riesgo financiero:** Requiere inversión continua para desarrollo y mantenimiento en el futuro que el equipo actual ya no tenga el proyecto.
+* **Riesgo regulatorio:** Cambios en normativas pueden afectar la operación de la plataforma si llega a expandirse en distintas regiones.
+* **Riesgo técnico:** Integración de múltiples fuentes de datos en tiempo real puede generar desafíos en estabilidad y escalabilidad.
+* **Riesgo de adopción:** La captación de usuarios iniciales es clave para que el mercado energético funcione adecuadamente.
+* **Riesgo financiero:** Requiere inversión continua para desarrollo y mantenimiento en el futuro que el equipo actual ya no tenga el proyecto.
 
 ## 6.2 Estrategias de Contingencia
 * Colaboración con expertos legales para cumplir regulaciones.
