@@ -144,6 +144,28 @@ Sección donde el usuario revisa a detalle la información de sus datos y su com
 
 <hr>
 
+# 📂 Estructura de Archivos
+## Carpeta assets
+En nuestro proyecto de React Native, la carpeta assets/ contiene los recursos estáticos que la aplicación necesita para su correcto funcionamiento
+
+<p align="center">
+
+<img src="https://github.com/user-attachments/assets/d296d49b-9447-44ff-a01b-e6aca42ccbb63">
+
+</p>
+
+## Carpeta src/screens
+
+La carpeta src/screens/ contiene las diferentes pantallas o vistas de la aplicación.
+
+<p align="center">
+
+<img src="https://github.com/user-attachments/assets/adfc9f86-80e5-4967-8e7d-c766b43b20f4">
+
+</p>
+
+<hr>
+
 # 💡 Conclusión:
 
 El proyecto GRID se ha desarrollado con un enfoque centrado en la experiencia del usuario, priorizando la navegación intuitiva y la claridad en la presentación de la información. A través de los prototipos en Figma, se han diseñado interfaces que permiten a los usuarios gestionar de manera eficiente su consumo y producción de energía, facilitando la interacción con la comunidad energética.
