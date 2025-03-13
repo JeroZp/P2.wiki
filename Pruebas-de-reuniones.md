@@ -8,3 +8,11 @@
 <hr>
 
 # ⏩ _Sprint 1_
+
+
+| Número | Fecha | Técnica seleccionada | Evidencias de la reunión | Conflictos presentados | Tema tratado | Participantes |
+|--|--|--|--|--|--|--|
+| 1 | 13/02/2025 | Entrevista: Se realizó una reunión con el usuario para recibir nuevamente explicaciones de las necesidades y el estado actual de la información que poseen y el desarrollo que ya tienen, para plantear posibles soluciones que fuesen acordes al tiempo, capacidad de respuesta del equipo. | <a href="">🎥 Grabación</a> | No se presentaron conflictos | **Se discutieron avances en la aplicación y posibles mejoras en los prototipos, basados en las necesidades del cliente.** También se solicitó acceso al repositorio de Azure para una mejor integración. | - Equipo de trabajo <br> - Felipe Mendoza |
+| 2 | 20/02/2025 | Entrevista: Se preguntó por la visión del equipo de desarrollo sobre la solución y las negociaciones con los clientes en relación con las necesidades de la app. | <a href="">🎥 Grabación</a> | No se presentaron conflictos | **Se analizaron mejoras en los prototipos y se revisaron avances en la aplicación**, asegurando que las funcionalidades cumplan con las expectativas del cliente. | - Equipo de trabajo <br> - Felipe Mendoza |
+| 3 | 27/02/2025 | Entrevista: Se preguntó por la visión del equipo de desarrollo sobre la solución y las negociaciones con los clientes en relación con las necesidades de la app. | <a href="">🎥 Grabación</a> | No se presentaron conflictos | **Conversaciones con el cliente para evaluar mejoras y ajustes en los prototipos**, garantizando que se alineen con los requerimientos establecidos. | - Equipo de trabajo <br> - Felipe Mendoza |
+| 4 | 06/03/2025 | Entrevista: Se preguntó por la visión del equipo de desarrollo sobre la solución y las negociaciones con los clientes en relación con las necesidades de la app. | <a href="">🎥 Grabación</a> | No se presentaron conflictos | **Se validaron avances en la aplicación y se discutieron nuevas propuestas de mejora en el diseño y funcionalidades**, basándose en el feedback del cliente. | - Equipo de trabajo <br> - Felipe Mendoza |
