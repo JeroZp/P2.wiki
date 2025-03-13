@@ -1,4 +1,4 @@
-# 1. Resumen Ejecutivo
+# ⚡ 1. Resumen Ejecutivo
 ## 1.1 Descripción del Negocio
 Este proyecto busca desarrollar una plataforma móvil innovadora para la gestión, monitoreo, compra y venta de energía dentro de comunidades energéticas. La plataforma optimiza el consumo y maximiza ingresos mediante herramientas avanzadas de análisis y datos en tiempo real. Su objetivo es permitir una interacción intuitiva con los recursos energéticos, ayudando a empresas y comunidades a tomar decisiones informadas sobre su consumo y comercialización de energía.
 
@@ -31,7 +31,9 @@ Existen plataformas similares en el mercado, pero esta solución se diferencia p
 * Ampliación de la base de usuarios y consolidación en el mercado.
 * Desarrollo de nuevas funcionalidades basadas en necesidades emergentes del sector.
 
-# 2. Descripción del Negocio
+***
+
+# 📖 2. Descripción del Negocio
 ## 2.1 Historia y Antecedentes
 Inicialmente y por autoría de un grupo de otro curso se desarrolló una página web para visualizar información energética, pero surgió la necesidad de una solución móvil más interactiva y con funcionalidades más avanzadas lo cual llevó el proyecto a la evolución hacia la actual plataforma que se está desarrollando y con diversas funcionalidades más afines con el mercado actual.
 
@@ -47,7 +49,11 @@ Inicialmente y por autoría de un grupo de otro curso se desarrolló una página
 * Transparencia
 * Eficiencia.
 
-# 3. Análisis del Mercado
+
+***
+
+
+# 📊  3. Análisis del Mercado
 ## 3.1 Investigación de Mercado
 El sector energético está en constante evolución con un crecimiento de soluciones descentralizadas y mercados energéticos digitales. Estudios recientes indican un aumento en la adopción de plataformas digitales para la gestión de energía, impulsado por la necesidad de optimización de costos y el auge de las energías renovables. Además, las políticas gubernamentales están favoreciendo la implementación de tecnologías de gestión energética, lo que abre oportunidades significativas para soluciones innovadoras como la nuestra.
 
@@ -69,7 +75,11 @@ Hemos identificado diversas soluciones en el mercado enfocadas en la gestión en
 * Adaptación a regulaciones energéticas de diferentes regiones.
 * Necesidad de robustecer la base de usuarios para generar suficiente liquidez en el mercado energético.
 
-# 4. Producto o Servicio
+
+***
+
+
+# 🛠️ 4. Producto o Servicio
 ## 4.1 Descripción del Producto/Servicio
 Nuestra aplicación móvil ofrece una plataforma centralizada para la gestión energética. A través de una interfaz intuitiva y herramientas avanzadas, los usuarios podrán:
 * Monitorear en tiempo real su consumo y producción de energía mediante gráficos interactivos.
@@ -87,7 +97,7 @@ Nuestra plataforma ofrece una solución innovadora que permite a los usuarios op
 * **Fase de expansión:** Integración del Marketplace de energía y crecimiento de la comunidad de usuarios.
 * **Fase de madurez:** Escalabilidad y diversificación de servicios.
 
-# 5. Implementación
+# ⏳ 5. Implementación
 ## 5.1 Cronograma (Semanas)
 * **1-4:** Acogimiento del proyecto y conexión con los avances previos realizados dentro de este
 * **4-8:** Desarrollo de App Móvil con visualización de datos.
@@ -104,7 +114,11 @@ Nuestra plataforma ofrece una solución innovadora que permite a los usuarios op
 * Infraestructura cloud para almacenamiento y procesamiento.
 * Desarrollo continuo y soporte técnico.
 
-# 6. Riesgos y Contingencias
+
+***
+
+
+# ⚠️ 6. Riesgos y Contingencias
 ## 6.1 Análisis de Riesgos
 El proyecto enfrenta varios riesgos clave:
 * **Riesgo regulatorio:** Cambios en normativas pueden afectar la operación de la plataforma si llega a expandirse en distintas regiones.
