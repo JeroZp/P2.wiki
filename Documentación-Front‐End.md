@@ -164,6 +164,9 @@ La carpeta src/screens/ contiene las diferentes pantallas o vistas de la aplicac
 
 </p>
 
+
+🚀 Tecnología utilizada: React Native 📱, que permite el desarrollo de aplicaciones móviles en JavaScript/TypeScript.
+
 <hr>
 
 # 💡 Conclusión:
