@@ -20,7 +20,7 @@ _**4.	Energía Almacenada:**_ La aplicación incluirá un módulo para monitorea
 |----------------------|------------|
 | **Estilo Arquitectónico:** | **Arquitectura Basada en Microservicios**<br>**Justificación:** Permite escalar cada servicio de manera independiente, facilitando la integración con terceros.<br>**Implicaciones:** Mayor complejidad en la gestión de despliegues y comunicación entre servicios, pero mayor flexibilidad. |
 | **Lenguaje de programación** | JavaScript / TypeScript |
-| **Aspectos técnicos** | Node.js, MySQL, TailwindCSS, FastAPI |
+| **Aspectos técnicos** | Node.js, Express js, PostgreSQL |
 | **Frameworks** | React Native, Expo |
 
 
@@ -40,7 +40,7 @@ https://lucid.app/lucidchart/52138e93-535e-461a-af1c-7a30414be137/edit?viewport_
 
 <div align="center">
 
-![image](https://github.com/user-attachments/assets/1957a1d1-fc17-4248-98f4-63637c4b7c2d)
+![Imagen de WhatsApp 2025-03-08 a las 17 59 36_77bfa29d](https://github.com/user-attachments/assets/0bfbb77f-74d7-4f08-be4b-54bfc644f1be)
 
 </div>
 
