@@ -137,17 +137,17 @@ El proyecto enfrenta varios riesgos clave:
 ## 8.1 Presupuesto pre-operación
 | RUBROS | FUENTES | FUENTES |
 |--|--|--|
-|   | Propio | Otras fuentes |
-| Personal |     |     |
-| Equipos |     |     |
-| Software |     |     |
-| Materiales |     |     |
-| Salidas de campo|     |     |
-| Material bibliográfico|     |     |
-| publicaciones, patentes o registro de software |     |     |
-| Servicios técnicos |     |     |
-| Viajes |     |     |
-| Total|     |     |
+|   | **Propio** | **Otras fuentes** |
+| **Personal** |     |     |
+| **Equipos** |     |     |
+| **Software** |     |     |
+| **Materiales** |     |     |
+| **Salidas de campo** |     |     |
+|** Material bibliográfico** |     |     |
+| **Publicaciones, patentes o registro de software** |     |     |
+| **Servicios técnicos** |     |     |
+| **Viajes** |     |     |
+| **Total** |     |     |
 
 ## 8.2 Presupuesto de la operación
 
