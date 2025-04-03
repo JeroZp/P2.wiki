@@ -131,3 +131,16 @@ El proyecto enfrenta varios riesgos clave:
 * Uso de tecnologías escalables para garantizar rendimiento.
 *  Estrategias de adquisición de usuarios a través de incentivos y alianzas estratégicas, por ejemplo sobre la mesa en primeras conversaciones se puso la idea de mucho mas adelante crear dentro de la aplicación juegos o dinámicas que incentiven a el usuario a permanecer dentro de la plataforma.
 
+# 7. Estrategia de marketing y ventas
+
+# 8. Finanzas
+## 8.1 Presupuesto pre-operación
+
+## 8.2 Presupuesto de la operación
+
+## 8.3 Primer año de operación
+
+## 8.4 Proyección en el primer año de operación
+
+# 9. Balance y punto de equilibrio
+
