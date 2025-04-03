@@ -38,7 +38,7 @@ El equipo combina habilidades en desarrollo, arquitectura de software, análisis
 * Sugerencias sobre el mejor momento para consumir o vender energía.
 
 ## 1.4 Mercado Objetivo
-Empresas con alto consumo energético interesadas en reducir costos, comunidades energéticas que buscan maximizar la eficiencia y organizaciones que promuevan el uso sostenible de la energía.
+Empresas con alto consumo energético, comunidades energéticas y organizaciones interesadas en reducir costos, maximizar eficiencia y promover el uso sostenible de la energía.
 
 ## 1.5 Competencia
 Existen plataformas similares en el mercado, pero esta solución se diferencia porque mezcla el uso de Machine Learning para predicciones precisas, marketplace de energía con modelos de optimización de precios e interfaz moderna pero en las plataformas similares que hay en el mercado ofrecen estas características por separado o no tan especificas como lo hacemos nosotros. Nuestra ventaja competitiva radica en:
@@ -162,6 +162,44 @@ El proyecto enfrenta varios riesgos clave:
 ***
 
 # 7. Estrategia de marketing y ventas
+## 7.1 Estrategia de Adquisición de Clientes
+
+### Marketing Digital:
+* Campañas en redes sociales dirigidas a comunidades energéticas y empresas.
+* Estrategias de contenido sobre eficiencia energética.
+
+### Alianzas Estratégicas:
+* Colaboración con empresas de energía renovable y asociaciones ambientales.
+* Acuerdos con proveedores de tecnología para integraciones futuras.
+
+### Referidos e Incentivos:
+* Programa de recompensas por recomendación de nuevos usuarios.
+* Descuentos y beneficios por participación activa en la plataforma.
+
+## 7.2 Estrategia de Retención y Fidelización
+
+### Gamificación:
+* Desafíos y recompensas para usuarios que optimicen su consumo.
+* Ranking de mejores usuarios en eficiencia energética.
+
+### Soporte y Educación:
+* Asesoría personalizada sobre ahorro energético.
+* Notificaciones inteligentes con recomendaciones personalizadas.
+
+### Actualizaciones y Nuevas Funcionalidades:
+* Innovaciones constantes basadas en feedback de usuarios.
+* Integración con dispositivos IoT para mayor automatización.
+
+## 7.3 Estrategia de Monetización
+
+### Suscripción Premium:
+
+* Acceso a reportes avanzados y modelos predictivos exclusivos.
+* Beneficios adicionales en el Marketplace.
+
+### Comisiones por Transacciones en el Marketplace:
+
+* Pequeña tarifa acumulada en el perfil del usuario por cada compra o venta de energía realizada.
 
 ***
 
