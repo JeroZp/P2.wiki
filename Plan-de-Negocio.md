@@ -151,6 +151,11 @@ El proyecto enfrenta varios riesgos clave:
 
 ## 8.2 Presupuesto de la operación
 
+| Costos fijos |
+| Rubro | Valor mensual |
+| Costos variables |
+| Rubro | Valor por unidad o cliente |
+
 ## 8.3 Primer año de operación
 
 ## 8.4 Proyección en el primer año de operación
