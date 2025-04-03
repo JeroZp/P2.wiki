@@ -1,31 +1,57 @@
 # ⚡ 1. Resumen Ejecutivo
 ## 1.1 Descripción del Negocio
-Este proyecto busca desarrollar una plataforma móvil innovadora para la gestión, monitoreo, compra y venta de energía dentro de comunidades energéticas. La plataforma optimiza el consumo y maximiza ingresos mediante herramientas avanzadas de análisis y datos en tiempo real. Su objetivo es permitir una interacción intuitiva con los recursos energéticos, ayudando a empresas y comunidades a tomar decisiones informadas sobre su consumo y comercialización de energía.
+Este proyecto consiste en el desarrollo de una plataforma móvil altamente innovadora para la gestión, monitoreo, compra y venta de energía dentro de comunidades energéticas. La aplicación optimiza el consumo y maximiza ingresos mediante herramientas avanzadas de análisis de datos en tiempo real y algoritmos de machine learning. Su objetivo principal es permitir a los usuarios interactuar de manera intuitiva con sus recursos energéticos, proporcionando detalles sobre consumo, predicciones personalizadas y oportunidades de comercio de energía.
+Diferenciadores clave:
+
+* **App móvil** para una experiencia ágil y accesible.
+
+* **Modelos predictivos** basados en patrones de consumo.
+
+* **Marketplace energético** con precios dinámicos y recomendaciones personalizadas.
+
+* **Monitoreo en tiempo real** con reportes detallados.
+
+* **Gamificación** (en fase futura) para fomentar el uso recurrente de la aplicación.
 
 ## 1.2 Equipo de Gestión
-* **Samuel Acosta Aristizábal:** Desempeña el rol de UI/UX Designer y desarrollador en este proyecto con experiencia y habilidades en frontend y como líder de negocio  
-* **Jerónimo Perez Baquero:** Desempeña el rol de arquitecto y tester en este proyecto y tiene habilidades notorias en banckend y pensamiento crítico
-* **Juan Jose Gabriel Cañon:** Desempeñando el rol de desarrollador dentro del proyecto y con experiencia previa en backend, data science y leading
-* **Katherin Nathalia Allin Murillo:** Desempeña el rol de analista en este proyecto y cuenta con habilidades en análisis de datos y diseño
+* **Samuel Acosta Aristizábal:** UI/UX Designer y desarrollador frontend. Especializado en diseño de interfaces y experiencia de usuario, líder de negocio con enfoque en estrategia de producto.  
+* **Jerónimo Perez Baquero:** Arquitecto y tester con amplia experiencia en backend, infraestructura y escalabilidad. Destacado por su pensamiento crítico y resolución de problemas técnicos complejos.
+* **Juan Jose Gabriel Cañon:** Desarrollador backend y especialista en data science. Experiencia en algoritmos de optimización y aprendizaje automático, clave para los modelos predictivos.
+* **Katherin Nathalia Allin Murillo:**  Analista de datos y diseñadora de procesos. Cuenta con habilidades en análisis de datos y diseño
 El equipo combina habilidades en desarrollo, arquitectura de software, análisis de datos y experiencia de usuario, lo que garantiza un desarrollo eficiente y orientado a la experiencia del usuario.
 
 ## 1.3 Servicios
-* **Visualización de Consumo y Producción:** Datos en tiempo real e históricos con gráficos interactivos.
-* **Modelos Predictivos:** Algoritmos de machine learning para optimizar el consumo y la producción energética.
-* **Mercado Energético:** Compra y venta de energía con precios dinámicos y recomendaciones inteligentes.
-* **Gestión de Energía Almacenada:** Monitoreo del estado de carga y capacidad de almacenamiento energético.
+### 1. Visualización de Consumo y Producción
+* Datos en tiempo real con dashboards personalizados.
+* Historial de consumo con tendencias y comparaciones.
+
+### 2. Modelos Predictivos
+* Algoritmos de machine learning para predecir demanda y optimizar consumo.
+* Recomendaciones automatizadas para reducir costos energéticos.
+
+### 3. Mercado Energético
+* Plataforma de compra y venta de energía con precios dinámicos.
+* Análisis de oferta y demanda en tiempo real.
+
+### 4. Gestión de Energía Almacenada
+* Monitoreo del estado de carga y optimización del almacenamiento.
+* Sugerencias sobre el mejor momento para consumir o vender energía.
 
 ## 1.4 Mercado Objetivo
-Empresas y comunidades energéticas que buscan monitorear y optimizar su consumo, reducir costos y comercializar sus excedentes energéticos.
+Empresas con alto consumo energético interesadas en reducir costos, comunidades energéticas que buscan maximizar la eficiencia y organizaciones que promuevan el uso sostenible de la energía.
 
 ## 1.5 Competencia
-Existen plataformas similares en el mercado, pero esta solución se diferencia porque mezcla el uso de Machine Learning para predicciones precisas, marketplace de energía con modelos de optimización de precios e interfaz moderna pero en las plataformas similares que hay en el mercado ofrecen estas características por separado o no tan especificas como lo hacemos nosotros.
+Existen plataformas similares en el mercado, pero esta solución se diferencia porque mezcla el uso de Machine Learning para predicciones precisas, marketplace de energía con modelos de optimización de precios e interfaz moderna pero en las plataformas similares que hay en el mercado ofrecen estas características por separado o no tan especificas como lo hacemos nosotros. Nuestra ventaja competitiva radica en:
+* Integración de Machine Learning y mercado energético en una sola aplicación.
+* Interfaz moderna y móvil con dashboards interactivos.
+* Enfoque en descentralización y optimización en tiempo real.
 
 ## 1.6 Objetivos a Corto y Largo Plazo
 ### Corto plazo: 
 * Desarrollo y lanzamiento de la aplicación con funcionalidades básicas de monitoreo y predicción.
 * Validación del modelo de negocio con usuarios iniciales.
 * Implementación de estrategias de captación de clientes.
+* Establecer alianzas estratégicas con empresas interesadas o comunidades energéticas
 ### Largo plazo: 
 * Expansión de la plataforma con la integración del módulo de Marketplace de energía.
 * Ampliación de la base de usuarios y consolidación en el mercado.
@@ -35,7 +61,7 @@ Existen plataformas similares en el mercado, pero esta solución se diferencia p
 
 # 📖 2. Descripción del Negocio
 ## 2.1 Historia y Antecedentes
-Inicialmente y por autoría de un grupo de otro curso se desarrolló una página web para visualizar información energética, pero surgió la necesidad de una solución móvil más interactiva y con funcionalidades más avanzadas lo cual llevó el proyecto a la evolución hacia la actual plataforma que se está desarrollando y con diversas funcionalidades más afines con el mercado actual.
+El proyecto inició como una solución web para visualizar datos energéticos, pero la creciente demanda de funcionalidades interactivas y debido a el auge de la movilidad digital surgió la necesidad de una solución móvil más interactiva y con funcionalidades más avanzadas lo cual llevó el proyecto a hacia la estapa actual que es el desarrollo de una plataforma móvil y con diversas funcionalidades más afines con el mercado actual.
 
 ## 2.2 Misión y Visión
 **Misión:** Proporcionar una solución innovadora y accesible para optimizar el consumo de energía en comunidades y empresas, promoviendo el uso eficiente de los recursos energéticos y facilitando la transición hacia un modelo energético descentralizado y sostenible.
@@ -43,11 +69,11 @@ Inicialmente y por autoría de un grupo de otro curso se desarrolló una página
 **Visión:** Convertirnos en la principal plataforma de intercambio y optimización de energía a nivel regional, ofreciendo herramientas tecnológicas avanzadas que permitan a los usuarios tomar el control de su consumo y producción energética, promoviendo la sostenibilidad y la eficiencia.
 
 ## 2.3 Valores
-* Sostenibilidad
-* Innovación
-* Accesibilidad
-* Transparencia
-* Eficiencia.
+* **Sostenibilidad:** Uso responsable de la energía.
+* **Innovación:** Desarrollo de tecnologías avanzadas.
+* **Accesibilidad:** Interfaz intuitiva y amigable.
+* **Transparencia:** Datos claros y confiables.
+* **Eficiencia:** Optimización en cada proceso.
 
 
 ***
@@ -58,7 +84,7 @@ Inicialmente y por autoría de un grupo de otro curso se desarrolló una página
 El sector energético está en constante evolución con un crecimiento de soluciones descentralizadas y mercados energéticos digitales. Estudios recientes indican un aumento en la adopción de plataformas digitales para la gestión de energía, impulsado por la necesidad de optimización de costos y el auge de las energías renovables. Además, las políticas gubernamentales están favoreciendo la implementación de tecnologías de gestión energética, lo que abre oportunidades significativas para soluciones innovadoras como la nuestra.
 
 ## 3.2 Segmentación del Mercado
-Empresas que buscan reducir costos energéticos y comunidades con consumos energéticos bajos o altos.
+Empresas o PYMEs que buscan reducir costos energéticos, comunidades con diversos niveles de consumos energéticos.
 
 ## 3.3 Clientes Objetivo
 Usuarios con interés en gestión eficiente de energía, incluyendo PYMEs, industrias y comunidades en general.
@@ -99,11 +125,11 @@ Nuestra plataforma ofrece una solución innovadora que permite a los usuarios op
 
 # ⏳ 5. Implementación
 ## 5.1 Cronograma (Semanas)
-* **1-4:** Acogimiento del proyecto y conexión con los avances previos realizados dentro de este
-* **4-8:** Desarrollo de App Móvil con visualización de datos.
-* **8-13:** Implementación de modelos predictivos y optimización de interfaz.
-* **13-16:** Desarrollo del Marketplace energético y estrategias de captación de usuarios.
-* **16-17:** Lanzamiento de la App Móvil con todos los procesos integrados.
+* **Semanas 1-4:** Acogimiento del proyecto y conexión con los avances previos realizados dentro de este
+* **Semanas 4-8:** Desarrollo de App Móvil con visualización de datos.
+* **Semanas 8-13:** Implementación de modelos predictivos y optimización de interfaz.
+* **Semanas 13-16:** Desarrollo del Marketplace energético y estrategias de captación de usuarios.
+* **Semanas 16-17:** Lanzamiento de la App Móvil con todos los procesos integrados.
 
 ## 5.2 Hitos Clave
 * MVP funcional.
