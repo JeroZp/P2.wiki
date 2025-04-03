@@ -135,9 +135,9 @@ El proyecto enfrenta varios riesgos clave:
 
 # 8. Finanzas
 ## 8.1 Presupuesto pre-operación
-| RUBROS | FUENTES |
-|   | Propio | Otras fuentes |
+| RUBROS | FUENTES | 
 |--|--|--|
+|   | Propio | Otras fuentes |
 | Personal |     |     |
 | Equipos |     |     |
 | Software |     |     |
