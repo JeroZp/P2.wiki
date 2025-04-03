@@ -151,11 +151,6 @@ El proyecto enfrenta varios riesgos clave:
 
 ## 8.2 Presupuesto de la operación
 
-| Costos fijos |
-| Rubro | Valor mensual |
-| Costos variables |
-| Rubro | Valor por unidad o cliente |
-
 <table border="1">
   <tr>
     <td colspan="2">Costos Fijos</td>
@@ -174,8 +169,16 @@ El proyecto enfrenta varios riesgos clave:
 </table>
 
 ## 8.3 Primer año de operación
+|Producto o Servicio | Valor por unidad o cliente |
+|--|--|
 
 ## 8.4 Proyección en el primer año de operación
+| Mes | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+|--|--|--|--|--|--|--|--|--|--|--|--|--|
+| Clientes o ventas estimadas | | | | | | | | | | | | |
+| Ingresos | | | | | | | | | | | | |
+| Egresos | | | | | | | | | | | | |
+| Total | | | | | | | | | | | | |
 
 # 9. Balance y punto de equilibrio
 
