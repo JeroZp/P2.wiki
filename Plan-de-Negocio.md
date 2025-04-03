@@ -143,7 +143,7 @@ El proyecto enfrenta varios riesgos clave:
 | **Software** |     |     |
 | **Materiales** |     |     |
 | **Salidas de campo** |     |     |
-|** Material bibliográfico** |     |     |
+| **Material bibliográfico** |     |     |
 | **Publicaciones, patentes o registro de software** |     |     |
 | **Servicios técnicos** |     |     |
 | **Viajes** |     |     |
