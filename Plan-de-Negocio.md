@@ -156,6 +156,23 @@ El proyecto enfrenta varios riesgos clave:
 | Costos variables |
 | Rubro | Valor por unidad o cliente |
 
+<table border="1">
+  <tr>
+    <td colspan="2">Costos Fijos</td>
+  </tr>
+  <tr>
+    <td>Rubro</td>
+    <td>Valor mensual</td>
+  </tr>
+  <tr>
+    <td colspan="2">Costos Variables</td>
+  </tr>
+  <tr>
+    <td>Rubro</td>
+    <td>Valor por unidad o cliente</td>
+  </tr>
+</table>
+
 ## 8.3 Primer año de operación
 
 ## 8.4 Proyección en el primer año de operación
