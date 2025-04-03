@@ -123,6 +123,8 @@ Nuestra plataforma ofrece una solución innovadora que permite a los usuarios op
 * **Fase de expansión:** Integración del Marketplace de energía y crecimiento de la comunidad de usuarios.
 * **Fase de madurez:** Escalabilidad y diversificación de servicios.
 
+***
+
 # ⏳ 5. Implementación
 ## 5.1 Cronograma (Semanas)
 * **Semanas 1-4:** Acogimiento del proyecto y conexión con los avances previos realizados dentro de este
@@ -157,7 +159,11 @@ El proyecto enfrenta varios riesgos clave:
 * Uso de tecnologías escalables para garantizar rendimiento.
 *  Estrategias de adquisición de usuarios a través de incentivos y alianzas estratégicas, por ejemplo sobre la mesa en primeras conversaciones se puso la idea de mucho mas adelante crear dentro de la aplicación juegos o dinámicas que incentiven a el usuario a permanecer dentro de la plataforma.
 
+***
+
 # 7. Estrategia de marketing y ventas
+
+***
 
 # 8. Finanzas
 ## 8.1 Presupuesto pre-operación
@@ -205,6 +211,8 @@ El proyecto enfrenta varios riesgos clave:
 | Ingresos | | | | | | | | | | | | |
 | Egresos | | | | | | | | | | | | |
 | Total | | | | | | | | | | | | |
+
+***
 
 # 9. Balance y punto de equilibrio
 
