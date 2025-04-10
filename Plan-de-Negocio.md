@@ -165,41 +165,41 @@ El proyecto enfrenta varios riesgos clave:
 ## 7.1 Estrategia de Adquisición de Clientes
 
 ### Marketing Digital:
-* Campañas en redes sociales dirigidas a comunidades energéticas y empresas.
-* Estrategias de contenido sobre eficiencia energética.
+* Campañas en redes sociales dirigidas a comunidades energéticas y empresas que puedan ser potenciales clientes de nuestra aplicación, esto con el objetivo de tener un mayor alcance y darnos a conocer ante el público indicado para garantizar el posicionamiento del que hablamos en pasos anteriores.
+* Estrategias de contenido sobre eficiencia energética con el objetivo de generar conciencia en nuestro público para lograr un impacto real en el mundo energético.
 
 ### Alianzas Estratégicas:
-* Colaboración con empresas de energía renovable y asociaciones ambientales.
-* Acuerdos con proveedores de tecnología para integraciones futuras.
+* Colaboración con empresas de energía renovable y asociaciones ambientales que nos puedan generar un valor agregado como proyecto y donde podamos explotar todo nuestro potencial.
+* Acuerdos con proveedores de tecnología para integraciones futuras de nuestra plataforma.
 
 ### Referidos e Incentivos:
-* Programa de recompensas por recomendación de nuevos usuarios.
-* Descuentos y beneficios por participación activa en la plataforma.
+* Programa de recompensas por recomendación de nuevos usuarios para captar nuevos usuarios que puedan conocer nuestro proyecto de una forma activa y puedan convertirse en una forma de publicidad UGC.
+* Descuentos y beneficios por participación activa en la plataforma para premiar la fidelidad de nuestros usuarios con el objetivo de conformar una comunidad sólida.
 
 ## 7.2 Estrategia de Retención y Fidelización
 
 ### Gamificación:
-* Desafíos y recompensas para usuarios que optimicen su consumo.
-* Ranking de mejores usuarios en eficiencia energética.
+* Recompensas para usuarios que optimicen su consumo con las estadísticas de nuestra plataforma para que se motiven a continuar con este propósito.
+* Ranking de mejores usuarios en eficiencia energética visible para todos los usuarios activos para generar la emoción de querer pertenecer y mejorar para hacerlo.
 
 ### Soporte y Educación:
-* Asesoría personalizada sobre ahorro energético.
-* Notificaciones inteligentes con recomendaciones personalizadas.
+* Asesoría personalizada sobre ahorro energético basado en el análisis de datos obtenidos en la aplicación.
+* Notificaciones inteligentes con recomendaciones personalizadas de acuerdo a el perfil de cada usuario y sus estadísticas.
 
 ### Actualizaciones y Nuevas Funcionalidades:
-* Innovaciones constantes basadas en feedback de usuarios.
+* Innovaciones constantes basadas en feedback de usuarios para que estos sientan que están siendo tenidos en cuenta y que su opinión es muy valiosa para nosostros como empresa.
 * Integración con dispositivos IoT para mayor automatización.
 
 ## 7.3 Estrategia de Monetización
 
 ### Suscripción Premium:
 
-* Acceso a reportes avanzados y modelos predictivos exclusivos.
+* Acceso a reportes avanzados y modelos predictivos exclusivos bajo el pago de una módica suma dde dinero .
 * Beneficios adicionales en el Marketplace.
 
 ### Comisiones por Transacciones en el Marketplace:
 
-* Pequeña tarifa acumulada en el perfil del usuario por cada compra o venta de energía realizada.
+* Pequeña tarifa acumulada en el perfil del usuario por cada compra o venta de energía realizada que puede ser redimible en próximas compras.
 
 ***
 
