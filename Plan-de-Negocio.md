@@ -207,7 +207,7 @@ El proyecto enfrenta varios riesgos clave:
 ## 8.1 Presupuesto pre-operación
 | RUBROS | DETALLES | FUENTES | FUENTES |
 |--|--|--|--|
-|   |   | **Propio** | **Otras fuentes** |
+|   |   | **Propio** | **Subcontratación** |
 | **Personal** | Salario de todo el personal requerido para el desarrollo del proyecto hasta que entre en su etapa funcional|$40'000.000|$0|
 | **Equipos** | Equipos de computo requerido para que el equipo pueda desarrollar en óptimas condiciones su trabajo|$11'039.600|$0|
 | **Software** |Render|$0|$0|
