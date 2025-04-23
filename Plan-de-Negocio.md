@@ -130,7 +130,7 @@ Nuestra plataforma ofrece una solución innovadora que permite a los usuarios op
 * **Semanas 1-4:** Acogimiento del proyecto y conexión con los avances previos realizados dentro de este
 * **Semanas 4-8:** Desarrollo de App Móvil con visualización de datos.
 * **Semanas 8-13:** Implementación de modelos predictivos y optimización de interfaz.
-* **Semanas 13-16:** Desarrollo del Marketplace energético y estrategias de captación de usuarios.
+* **Semanas 13-16:** Desarrollo del Marketplace energético, desarrollo de estrategias de captación de usuarios y prueba piloto.
 * **Semanas 16-17:** Lanzamiento de la App Móvil con todos los procesos integrados.
 
 ## 5.2 Hitos Clave
@@ -205,19 +205,19 @@ El proyecto enfrenta varios riesgos clave:
 
 # 8. Finanzas
 ## 8.1 Presupuesto pre-operación
-| RUBROS | FUENTES | FUENTES |
-|--|--|--|
-|   | **Propio** | **Otras fuentes** |
-| **Personal** |     |     |
-| **Equipos** |     |     |
-| **Software** |     |     |
-| **Materiales** |     |     |
-| **Salidas de campo** |     |     |
-| **Material bibliográfico** |     |     |
-| **Publicaciones, patentes o registro de software** |     |     |
-| **Servicios técnicos** |     |     |
-| **Viajes** |     |     |
-| **Total** |     |     |
+| RUBROS | DETALLES | FUENTES | FUENTES |
+|--|--|--|--|
+|   |   | **Propio** | **Otras fuentes** |
+| **Personal** | Salario de todo el personal requerido para el desarrollo del proyecto hasta que entre en su etapa funcional|$40'000.000|$0|
+| **Equipos** | Equipos de computo requerido para que el equipo pueda desarrollar en óptimas condiciones su trabajo|$11'039.600|$0|
+| **Software** |Render|$0|$0|
+| **Licencias** | Usualmente se usan herramientas que tienen licencias permisivas y no requieren pagos ni restricciones comerciales |$0|$0|
+| **Pruebas piloto** |Equipos para realizar las pruebas |$2'000.000|$0|
+| **Servidores y base de datos** |Almacenamiento de datos sensibles|$0|$0|
+| **Campaña de marketing en redes** |Las del grupo Meta, LinkedIn y TikTok|$0|$8.000.000|
+| **Asesoría legal y registro de marca** |Consultoría regulatoria para cumplimiento energético y procesos legales|$0|$7'000.000|
+| **Diseño de branding y logo profesional** |Creación de una identidad de la marca y diseño al cual se apegarán los desarrollladores|$1'400.000|$0|
+| **Total** |     |$54'439.000|$15'000.000|
 
 ## 8.2 Presupuesto de la operación
 
