@@ -246,19 +246,19 @@ El proyecto enfrenta varios riesgos clave:
   </tr>
   <tr>
     <td>Consumo en la nube por uso de datos</td>
-    <td>$1.000</td>
+    <td>$300</td>
   </tr>
   <tr>
     <td>Almacenamiento adicional historial energético, gráficas e informes</td>
-    <td>$400</td>
+    <td>$100</td>
   </tr>
   <tr>
     <td>Envío de notificaciones y correos personalizados</td>
-    <td>$200</td>
+    <td>$50</td>
   </tr>
   <tr>
     <td>Soporte 24/7</td>
-    <td>$300</td>
+    <td>$80</td>
   </tr>
 </table>
 
