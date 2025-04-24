@@ -242,7 +242,7 @@ El proyecto enfrenta varios riesgos clave:
     <td>$1'500.000</td>
   </tr>
   <tr>
-    <td colspan="2">### Costos Variables x usuario</td>
+    <td colspan="2">**Costos Variables x usuario**</td>
   </tr>
   <tr>
     <td>Consumo en la nube por uso de datos</td>
