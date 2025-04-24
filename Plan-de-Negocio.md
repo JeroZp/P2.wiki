@@ -263,11 +263,14 @@ El proyecto enfrenta varios riesgos clave:
 </table>
 
 ## 8.3 Primer año de operación
+
 ### Tipo de servicio a ofrecer y valor por cliente
+
 |Producto o Servicio | Valor por unidad o cliente |
 |--|--|
 
 ### Proyección en el primer año de operación
+
 | Mes | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
 |--|--|--|--|--|--|--|--|--|--|--|--|--|
 | Clientes o ventas estimadas | | | | | | | | | | | | |
