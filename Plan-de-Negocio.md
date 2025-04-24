@@ -223,7 +223,7 @@ El proyecto enfrenta varios riesgos clave:
 
 <table border="1">
   <tr>
-    <td colspan="2">### Costos Fijos</td>
+    <td colspan="2"><b>Costos Fijos</b></td>
   </tr>
   <tr>
     <td>Salario de desarrolladores y encargados del mantenimiento</td>
@@ -242,7 +242,7 @@ El proyecto enfrenta varios riesgos clave:
     <td>$1'500.000</td>
   </tr>
   <tr>
-    <td colspan="2">**Costos Variables x usuario**</td>
+    <td colspan="2"><b>Costos Variables x usuario</b></td>
   </tr>
   <tr>
     <td>Consumo en la nube por uso de datos</td>
