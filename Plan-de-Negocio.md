@@ -280,7 +280,6 @@ El proyecto enfrenta varios riesgos clave:
 | Egresos |$7'776.000|$7'829.000|$7'908.500|$7'988.000|$8'094.000|$8'253.000|$8'412.000|$8'571.000|$8'783.000|$9.048.000|$9'419.000|$9'843.000|
 | Total |-$7'514.000|-$7'.305.000|-$6'985.000|-$6'678.000|-$6'260.000|-$5'633.000|-$5'186.000|-$4'379.000|-$3'543.000|-$2'498.000|-$1'035.000|$637.000|
 
-***
-
-# 9. Balance y punto de equilibrio
+### Balance y punto de equilibrio
+![image](https://github.com/user-attachments/assets/ed7d2b93-ead7-47dc-a4d8-aa5527fd0670)
 
