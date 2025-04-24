@@ -1,4 +1,4 @@
-# ¡Bienvenido!
+# ¡Bienvenidx!
 Este proyecto es una plataforma móvil que permite gestionar, monitorear, comprar y vender energía en comunidades energéticas. Su objetivo es ofrecer una experiencia intuitiva para optimizar el consumo y maximizar ingresos mediante herramientas avanzadas y datos en tiempo real.
 
 ### Características Principales
