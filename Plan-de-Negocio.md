@@ -226,20 +226,20 @@ El proyecto enfrenta varios riesgos clave:
     <td colspan="2"><strong>Costos Fijos</strong></td>
   </tr>
   <tr>
-    <td>Salario de desarrolladores y encargados del mantenimiento</td>
-    <td>$7'000.000</td>
+    <td>Salario de desarrolladores encargados del mantenimiento</td>
+    <td>$4'000.000</td>
   </tr>
   <tr>
     <td>Soporte técnico para atención a usuarios y detección de bugs</td>
-    <td>$2'500.000</td>
+    <td>$1'500.000</td>
   </tr>
   <tr>
-    <td>Asesoría legal externa y gestión contable</td>
-    <td>$2'000.000</td>
+    <td>Gestión contable</td>
+    <td>$1'423.500</td>
   </tr>
   <tr>
     <td>Marketing de retención de usuarios y divulgación de contenido</td>
-    <td>$1'500.000</td>
+    <td>$800.000</td>
   </tr>
   <tr>
     <td colspan="2"><b>Costos Variables x usuario</b></td>
