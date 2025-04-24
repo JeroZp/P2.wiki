@@ -223,7 +223,7 @@ El proyecto enfrenta varios riesgos clave:
 
 <table border="1">
   <tr>
-    <td colspan="2"><b>Costos Fijos</b></td>
+    <td colspan="2"><strong>Costos Fijos</strong></td>
   </tr>
   <tr>
     <td>Salario de desarrolladores y encargados del mantenimiento</td>
