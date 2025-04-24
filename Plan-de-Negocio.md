@@ -266,17 +266,17 @@ El proyecto enfrenta varios riesgos clave:
 
 ### Tipo de servicio a ofrecer y valor por cliente
 
-|Producto o Servicio | Porcentaje de clientes | Valor por cliente activo |
+|Servicio | Porcentaje de clientes | Valor por cliente activo |
 |--|--|--|
 |Suscripción premium con acceso a reportes avanzados y modelos predictivos exclusivos|15%|$12.000|
-|Anuncios y publicidades|100%|$420|
+|Pauta por muestra de anuncios y publicidades|100%|$420|
 
 ### Proyección en el primer año de operación
 
 | Mes | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
 |--|--|--|--|--|--|--|--|--|--|--|--|--|
-| Clientes o ventas estimadas | | | | | | | | | | | | |
-| Ingresos | | | | | | | | | | | | |
+| Clientes o ventas estimadas |100|200|350|500|700|1.000|1.300|1.600|2.000|2.500|3.200|4.000|
+| Ingresos |$222.000|$444.000|$783.000|$1'110.000|$1'554.000|$2'220.000|$2'886.000|$3'552.000|$4'440.000|$5'550.000|$7'104.000|$8'880.000|
 | Egresos | | | | | | | | | | | | |
 | Total | | | | | | | | | | | | |
 
