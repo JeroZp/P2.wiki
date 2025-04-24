@@ -205,6 +205,9 @@ El proyecto enfrenta varios riesgos clave:
 
 # 8. Finanzas
 ## 8.1 Presupuesto pre-operación
+
+Apegándonos al cronograma de trabajo expuesto anteriormente se desarrollará la base del proyecto de la semana 1 a la semana 16 y a continuación se plasma lo necesario para que este se lleve a cabo: 
+
 | RUBROS | DETALLES | FUENTES | FUENTES |
 |--|--|--|--|
 |   |   | **Propio** | **Subcontratación** |
