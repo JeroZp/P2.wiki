@@ -223,48 +223,40 @@ El proyecto enfrenta varios riesgos clave:
 
 <table border="1">
   <tr>
-    <td colspan="2">Costos Fijos</td>
+    <td colspan="2">### Costos Fijos</td>
   </tr>
   <tr>
-    <td>Rubro</td>
-    <td>Valor mensual</td>
-  </tr>
-  <tr>
-    <td>Rubro</td>
-    <td>Valor mensual</td>
-  </tr>
- <tr>
     <td>Salario de desarrolladores y encargados del mantenimiento</td>
     <td>$7'000.000</td>
   </tr>
- <tr>
+  <tr>
     <td>Soporte técnico para atención a usuarios y detección de bugs</td>
     <td>$2'500.000</td>
   </tr>
- <tr>
+  <tr>
     <td>Asesoría legal externa y gestión contable</td>
     <td>$2'000.000</td>
   </tr>
- <tr>
+  <tr>
     <td>Marketing de retención de usuarios y divulgación de contenido</td>
     <td>$1'500.000</td>
   </tr>
   <tr>
-    <td colspan="2">Costos Variables x usuario</td>
+    <td colspan="2">### Costos Variables x usuario</td>
   </tr>
   <tr>
     <td>Consumo en la nube por uso de datos</td>
     <td>$1.000</td>
   </tr>
- <tr>
+  <tr>
     <td>Almacenamiento adicional historial energético, gráficas e informes</td>
     <td>$400</td>
   </tr>
- <tr>
+  <tr>
     <td>Envío de notificaciones y correos personalizados</td>
     <td>$200</td>
   </tr>
- <tr>
+  <tr>
     <td>Soporte 24/7</td>
     <td>$300</td>
   </tr>
