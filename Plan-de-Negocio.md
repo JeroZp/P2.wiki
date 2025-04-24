@@ -266,8 +266,10 @@ El proyecto enfrenta varios riesgos clave:
 
 ### Tipo de servicio a ofrecer y valor por cliente
 
-|Producto o Servicio | Valor por unidad o cliente |
-|--|--|
+|Producto o Servicio | Porcentaje de clientes | Valor por cliente activo |
+|--|--|--|
+|Suscripción premium con acceso a reportes avanzados y modelos predictivos exclusivos|15%|$12.000|
+|Anuncios y publicidades|100%|$420|
 
 ### Proyección en el primer año de operación
 
