@@ -1,15 +1,17 @@
 # 🛠️ Documentación de Testeo
 
-## 🔗 Link de redirección a casos de testeo y reporte de bugs  
-Para acceder a los **casos de prueba** y realizar el **reporte de bugs**, visita el siguiente enlace:  
+## 🔗 Link de redirección a casos de testeo, reporte de bugs, protocolo de usabilidad y pruebas de integración
+Para acceder a los **casos de prueba**, realizar el **reporte de bugs**, ver el protocolo de usabilidad y las pruebas de integración, visita el siguiente enlace:  
 
-🔗 [Casos de Testeo y Reporte de Bugs](https://github.com/JeroZp/P2/releases)
+🔗 [Release Testing](https://github.com/JeroZp/P2/releases)
 
 ---
 
 ### 📌 ¿Para qué sirve este enlace?  
 - 📋 **Visualizar casos de prueba**.  
 - 🐛 **Reportar errores o bugs** detectados durante el desarrollo y pruebas.  
+- 📋 **Visualizar protocolo de usabilidad**
+- 📊 **Pruebas de integración**
 - 📊 **Consultar mejoras y correcciones**.  
 
 
