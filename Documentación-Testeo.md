@@ -10,8 +10,8 @@ Para acceder a los **casos de prueba**, realizar el **reporte de bugs**, ver el 
 ### 📌 ¿Para qué sirve este enlace?  
 - 📋 **Visualizar casos de prueba**.  
 - 🐛 **Reportar errores o bugs** detectados durante el desarrollo y pruebas.  
-- 📋 **Visualizar protocolo de usabilidad**
-- 📊 **Pruebas de integración**
+- 📋 **Visualizar protocolo de usabilidad**.
+- 📊 **Pruebas de integración**.
 - 📊 **Consultar mejoras y correcciones**.  
 
 
