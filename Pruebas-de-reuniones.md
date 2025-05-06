@@ -24,3 +24,14 @@
 <hr>
 
 # 🔄 _Sprint 2_
+
+
+Número | Fecha | Técnica seleccionada | Evidencias de la reunión | Conflictos presentados | Tema tratado | Participantes
+-- | -- | -- | -- | -- | -- | --
+1 | 27/03/2025 | Reunión con el cliente: Presentación de avances de funcionalidad | ![image](https://github.com/user-attachments/assets/e6f3926e-10ec-4982-90bb-8c90f597e69c) | No se presentaron conflictos | Se presentó la muestra de avances de la funcionalidad de la app, destacando nuevas características y cómo cumplen con los requerimientos del cliente. | - Equipo de trabajo  - Cliente: Felipe Mendoza
+2 | 03/04/2025 | Reunión con el cliente: Actualización al plan de negocios | ![image](https://github.com/user-attachments/assets/9021c490-d617-4ffe-afd3-6036291cea99) | No se presentaron conflictos | Se discutió la actualización del plan de negocios, ajustando las metas según las nuevas necesidades y feedback del cliente. | - Equipo de trabajo  - Cliente: Felipe Mendoza
+
+
+## Reuniones de avances de equipo de desarrollo
+
+![image](https://github.com/user-attachments/assets/295b18b6-c20a-4de6-8df2-0a1f8c7b9e55)
