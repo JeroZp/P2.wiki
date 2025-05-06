@@ -35,3 +35,6 @@ Número | Fecha | Técnica seleccionada | Evidencias de la reunión | Conflictos
 ## Reuniones de avances de equipo de desarrollo
 
 ![image](https://github.com/user-attachments/assets/295b18b6-c20a-4de6-8df2-0a1f8c7b9e55)
+
+
+# 🚀 _Sprint 3_
