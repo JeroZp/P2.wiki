@@ -147,17 +147,56 @@ Nuestra plataforma ofrece una solución innovadora que permite a los usuarios op
 
 
 # ⚠️ 6. Riesgos y Contingencias
-## 6.1 Análisis de Riesgos
-El proyecto enfrenta varios riesgos clave:
-* **Riesgo regulatorio:** Cambios en normativas pueden afectar la operación de la plataforma si llega a expandirse en distintas regiones.
-* **Riesgo técnico:** Integración de múltiples fuentes de datos en tiempo real puede generar desafíos en estabilidad y escalabilidad.
-* **Riesgo de adopción:** La captación de usuarios iniciales es clave para que el mercado energético funcione adecuadamente.
-* **Riesgo financiero:** Requiere inversión continua para desarrollo y mantenimiento en el futuro que el equipo actual ya no tenga el proyecto.
+## 1. Riesgo técnico:
+* La integración de múltiples fuentes de datos en tiempo real puede generar desafíos en estabilidad y escalabilidad, además de poder presentar fallos en la infraestructura tecnológica como puede ser el backend o pérdida de datos, entre otros.
 
-## 6.2 Estrategias de Contingencia
-* Colaboración con expertos legales para cumplir regulaciones.
+**Contingencia:**
+
 * Uso de tecnologías escalables para garantizar rendimiento.
-*  Estrategias de adquisición de usuarios a través de incentivos y alianzas estratégicas, por ejemplo sobre la mesa en primeras conversaciones se puso la idea de mucho mas adelante crear dentro de la aplicación juegos o dinámicas que incentiven a el usuario a permanecer dentro de la plataforma.
+* Implementar redundancia de copias de seguridad automáticas para en caso de perdida recuperar la mayor cantidad posible de datos.
+* Pruebas automatizadas y protocolos de recuperación ante desastres (DRP).
+
+## 2. Riesgo de seguridad y privacidad:
+* Acceso no autorizado a datos sensibles como consumo energético, información personal y transacciones de otros usuarios.
+
+**Contingencia:**
+
+* Auditorías de seguridad periódicas y pruebas de penetración.
+
+## 3. Riesgo de dependencia de infraestructura externa:
+* Caídas o cambios en servicios de terceros como los servicios de nube.
+
+**Contingencia:**
+
+*Arquitectura desacoplada para facilitar migraciones.
+*Plan B con proveedores alternativos.
+
+## 4. Riesgos legales o regulatorios:
+* Cambios en normativas pueden afectar la operación de la plataforma si llega a expandirse en distintas regiones o cambios en regulaciones energéticas que restrinjan la comercialización entre usuarios o impongan nuevas exigencias legales.
+
+**Contingencia:**
+
+* Colaboración con expertos legales para cumplir regulaciones.
+* Seguimiento continuo a regulaciones locales e internacionales.
+* Asesoría legal especializada en el sector energético.
+* Flexibilidad en nuestro plan de negocios para adaptarse rápidamente a cualquier cambio.
+
+## 5. Riesgo de aceptación del usuario:
+* Baja adopción por parte de las comunidades energéticas o usuarios finales debido a desconocimiento o barreras tecnológicas.
+
+**Contingencia:**
+
+* Interfaz intuitiva con un diseño enfocado en todos nuestros potenciales usuarios.
+* Gamificación y/o recompensas para incentivar a los usuarios iniciales a permanecer dentro de la plataforma y atraer nuevos usuarios.
+
+## 6. Riesgo financiero:
+*  Puede que exista falta de capital para completar el desarrollo del proyecto o mantenerlo hasta que llegue al punto de equilibrio, eso sin tener en cuenta que requiere inversión continua para el desarrollo y mantenimiento del proyecto en el futuro.
+
+**Contingencia:**
+
+* Control estricto de gastos y priorización de funcionalidades esenciales (MVP).
+* Plan de monetización gradual y diversificado.
+* Implementación de las suscripciones premium antes de lo previsto para garantizar este ingreso que es casi fijo en un porcentaje de los usuarios activos.
 
 ***
 
