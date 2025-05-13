@@ -161,7 +161,7 @@ El proyecto enfrenta varios riesgos clave:
 
 ***
 
-# 7. Estrategia de marketing y ventas
+# 💡7. Estrategia de marketing y ventas
 ## 7.1 Estrategia de Adquisición de Clientes
 
 ### Marketing Digital:
@@ -203,7 +203,7 @@ El proyecto enfrenta varios riesgos clave:
 
 ***
 
-# 8. Finanzas
+# 💰8. Finanzas
 ## 8.1 Presupuesto pre-operación
 
 Apegándonos al cronograma de trabajo expuesto anteriormente se desarrollará la base del proyecto de la semana 1 a la semana 16 y a continuación se plasma lo necesario para que este se lleve a cabo: 
@@ -285,4 +285,6 @@ Apegándonos al cronograma de trabajo expuesto anteriormente se desarrollará la
 
 ### Balance y punto de equilibrio
 ![image](https://github.com/user-attachments/assets/ed7d2b93-ead7-47dc-a4d8-aa5527fd0670)
+
+# 📣9. Viabilidad del proyecto 
 
