@@ -147,7 +147,7 @@ Nuestra plataforma ofrece una solución innovadora que permite a los usuarios op
 
 
 # ⚠️ 6. Riesgos y Contingencias
-## 1. Riesgo técnico:
+## 6.1 Riesgo técnico:
 * La integración de múltiples fuentes de datos en tiempo real puede generar desafíos en estabilidad y escalabilidad, además de poder presentar fallos en la infraestructura tecnológica como puede ser el backend o pérdida de datos, entre otros.
 
 **Contingencia:**
@@ -156,22 +156,22 @@ Nuestra plataforma ofrece una solución innovadora que permite a los usuarios op
 * Implementar redundancia de copias de seguridad automáticas para en caso de perdida recuperar la mayor cantidad posible de datos.
 * Pruebas automatizadas y protocolos de recuperación ante desastres (DRP).
 
-## 2. Riesgo de seguridad y privacidad:
+## 6.2 Riesgo de seguridad y privacidad:
 * Acceso no autorizado a datos sensibles como consumo energético, información personal y transacciones de otros usuarios.
 
 **Contingencia:**
 
 * Auditorías de seguridad periódicas y pruebas de penetración.
 
-## 3. Riesgo de dependencia de infraestructura externa:
+## 6.3 Riesgo de dependencia de infraestructura externa:
 * Caídas o cambios en servicios de terceros como los servicios de nube.
 
 **Contingencia:**
 
-*Arquitectura desacoplada para facilitar migraciones.
-*Plan B con proveedores alternativos.
+* Arquitectura desacoplada para facilitar migraciones.
+* Plan B con proveedores alternativos.
 
-## 4. Riesgos legales o regulatorios:
+## 6.4 Riesgos legales o regulatorios:
 * Cambios en normativas pueden afectar la operación de la plataforma si llega a expandirse en distintas regiones o cambios en regulaciones energéticas que restrinjan la comercialización entre usuarios o impongan nuevas exigencias legales.
 
 **Contingencia:**
@@ -181,7 +181,7 @@ Nuestra plataforma ofrece una solución innovadora que permite a los usuarios op
 * Asesoría legal especializada en el sector energético.
 * Flexibilidad en nuestro plan de negocios para adaptarse rápidamente a cualquier cambio.
 
-## 5. Riesgo de aceptación del usuario:
+## 6.5 Riesgo de aceptación del usuario:
 * Baja adopción por parte de las comunidades energéticas o usuarios finales debido a desconocimiento o barreras tecnológicas.
 
 **Contingencia:**
@@ -189,7 +189,7 @@ Nuestra plataforma ofrece una solución innovadora que permite a los usuarios op
 * Interfaz intuitiva con un diseño enfocado en todos nuestros potenciales usuarios.
 * Gamificación y/o recompensas para incentivar a los usuarios iniciales a permanecer dentro de la plataforma y atraer nuevos usuarios.
 
-## 6. Riesgo financiero:
+## 6.6 Riesgo financiero:
 *  Puede que exista falta de capital para completar el desarrollo del proyecto o mantenerlo hasta que llegue al punto de equilibrio, eso sin tener en cuenta que requiere inversión continua para el desarrollo y mantenimiento del proyecto en el futuro.
 
 **Contingencia:**
