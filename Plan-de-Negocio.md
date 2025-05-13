@@ -325,5 +325,14 @@ Apegándonos al cronograma de trabajo expuesto anteriormente se desarrollará la
 ### Balance y punto de equilibrio
 ![image](https://github.com/user-attachments/assets/ed7d2b93-ead7-47dc-a4d8-aa5527fd0670)
 
-# 📣9. Viabilidad del proyecto 
+***
 
+# 📣9. Viabilidad del proyecto y conclusión
+
+Este proyecto en general presenta una propuesta de alto valor y tiene unas bases muy sólidas, en este apartado específico del proyecto donde nos enfocamos en una app móvil para la gestión, monitoreo, compra y venta de energía dentro de comunidades energéticas, aborda de forma inteligente una necesidad del mercado actualmente pero que crecerá conforme pase el tiempo.
+
+La combinación de monitoreo en tiempo real, modelos predictivos basados en patrones de consumo y el marketplace energético permitirá no solo optimizar el uso de la energía, sino también empoderar a los usuarios como actores activos en la generación y comercialización de esta.
+
+Además, la orientación hacia la sostenibilidad, la eficiencia energética y la usabilidad hace que este proyecto genere un impacto social, económico y ambiental positivo, alineándose con tendencias globales y políticas públicas en materia de energía limpia.
+
+En conclusión, el proyecto es técnica y estratégicamente viable, con alto potencial de adopción en comunidades energéticas. Está preparado para convertirse en una solución innovadora que transforme la manera en que las personas gestionan y comercializan su energía, además de ser un proyecto que por la estructura de su elaboración es escalable y facilmente podrá ser comprendido por futuros equipos de trabajo.
