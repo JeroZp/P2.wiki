@@ -8,7 +8,7 @@ Evaluar la usabilidad de la aplicación móvil **"Energía Comunitaria"**, enfoc
 
 ## 2. Metodología 📝
 
-Se llevará a cabo una prueba con seis usuarios, que incluirán tanto administradores de la plataforma como usuarios finales. Se asignarán tareas específicas relacionadas con la visualización de datos energéticos, la compra y venta de energía, y la optimización del consumo. Las métricas de eficiencia y eficacia se registrarán utilizando una combinación de observación directa y herramientas de seguimiento.
+Se llevará a cabo una prueba con cinco usuarios, que incluirán usuarios finales. Se asignarán tareas específicas relacionadas con la visualización de datos energéticos, la compra y venta de energía, y la optimización del consumo. Las métricas de eficiencia y eficacia se registrarán utilizando una combinación de observación directa y herramientas de seguimiento.
 
 **Equipos y herramientas:**
 
@@ -22,11 +22,11 @@ Se llevará a cabo una prueba con seis usuarios, que incluirán tanto administra
 
 * **Lugar:** Sala de pruebas, Universidad EAFIT
 
-* **Fecha:** Lunes 12 de mayo de 2025
+* **Fecha:** Lunes 14 de mayo de 2025
 
-* Preparación de la prueba: 2:00 p.m.
+* Preparación de la prueba: 3:00 p.m.
 
-* Inicio de la prueba con usuarios: 2:30 p.m.
+* Inicio de la prueba con usuarios: 3:30 p.m.
 
 * Cierre: 4:30 p.m.
 
@@ -38,13 +38,13 @@ Se llevará a cabo una prueba con seis usuarios, que incluirán tanto administra
 
 * **1 técnico:** Manejará el equipo de grabación y la herramienta de observación.
 
-* **6 usuarios finales:** Participarán en la evaluación.
+* **5 usuarios finales:** Participarán en la evaluación.
 
 ## 4. Muestra 👥
 
 La muestra estará compuesta por usuarios de distintos niveles dentro de la aplicación:
 
-* **2 administradores:** Personas encargadas de la gestión de la plataforma.
+* **1 administradores:** Personas encargadas de la gestión de la plataforma.
 
 * **4 usuarios finales:** Miembros de comunidades energéticas que utilizarán la app para monitorear su consumo y producción energética.
 
