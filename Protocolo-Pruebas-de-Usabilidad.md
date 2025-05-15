@@ -141,3 +141,10 @@ Después de la prueba, los participantes calificaron cada afirmación en una esc
 
 Recibimos comentarios positivos por parte de los usuarios en la prueba, les pareció intuitiva y facil de manipular la aplicación
 
+## Documentación del proceso
+
+![Imagen de WhatsApp 2025-05-15 a las 12 54 52_22bba14e](https://github.com/user-attachments/assets/902bfd3b-0311-4ab9-a997-aea645f39b64)
+![Imagen de WhatsApp 2025-05-15 a las 12 54 53_86c637a0](https://github.com/user-attachments/assets/e8432598-18c0-49ac-b1ca-f22e2e4e99b7)
+
+[Link al video con las pruebas de la realización del protocolo](https://youtube.com/shorts/_LQVJNEDc60?feature=share)
+
