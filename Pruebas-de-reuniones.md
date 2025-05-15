@@ -38,3 +38,8 @@ Número | Fecha | Técnica seleccionada | Evidencias de la reunión | Conflictos
 
 
 # 🚀 _Sprint 3_
+
+Número | Fecha | Técnica seleccionada | Evidencias de la reunión | Conflictos presentados | Tema tratado | Participantes
+-- | -- | -- | -- | -- | -- | --
+1 | 09/05/2025 | Reunión con el cliente: Presentación de funcionalidades finales | [Grabación](https://eafit-my.sharepoint.com/:v:/g/personal/knallinm_eafit_edu_co/EaOPJVPgdWxFlPYEOxZ349MB31JYyo1h9S6qnSyMej6nLw) | No se presentaron conflictos | Se presentó la muestra del estado actual de la aplicación donde se cumplen todos los requisitos prometidos al inicio del proyecto. | - Equipo de trabajo  - Cliente: Felipe Mendoza
+![Imagen de WhatsApp 2025-05-14 a las 20 19 34_139a8ec2](https://github.com/user-attachments/assets/bc88c23b-7c98-4425-9b66-73f39c6dd97f)
