@@ -105,29 +105,39 @@ Si la interfaz para comprar y vender energía es clara y eficiente, los usuarios
 
 * 4 de 6 usuarios la completan en menos de 3 minutos.
 
-## 7. Cuestionario SUS (System Usability Scale) 📊
+## 7. Resultados 📊
 
-Después de la prueba, los participantes calificarán cada afirmación en una escala de 1 (Totalmente en desacuerdo) a 5 (Totalmente de acuerdo):
+Después de la prueba, los participantes calificaron cada afirmación en una escala de 1 (Totalmente en desacuerdo) a 5 (Totalmente de acuerdo):
 
 * Me gustaría usar esta aplicación con frecuencia.
+![image](https://github.com/user-attachments/assets/61918e69-a338-42b9-8b6a-5a776222361e)
 
 * Encontré la aplicación innecesariamente compleja.
+![image](https://github.com/user-attachments/assets/95866c1e-56c3-4fff-ba62-e7cc697f3c54)
 
 * Consideré que la aplicación era fácil de usar.
+![image](https://github.com/user-attachments/assets/70c996ef-04f1-4238-a0f5-8a0a43c17cf1)
 
 * Necesité ayuda de alguien para usar la aplicación.
+![image](https://github.com/user-attachments/assets/b9a1389a-068c-4437-8065-425dc6aaf8b5)
 
 * Las funciones de la aplicación estaban bien integradas.
+![image](https://github.com/user-attachments/assets/8e9b7e30-5bc0-4954-92ea-c3740b366a82)
 
 * Me pareció que la aplicación tenía demasiada inconsistencia.
+![image](https://github.com/user-attachments/assets/9878a834-01cc-41c8-b3c1-31c4c8ee5803)
 
 * Aprendí a usar la aplicación rápidamente.
+![image](https://github.com/user-attachments/assets/949e07af-d785-47f6-8b7b-520a63bb171f)
 
 * Encontré la aplicación engorrosa de usar.
+![image](https://github.com/user-attachments/assets/5e99bfcf-3f3a-4a80-906d-ce35a6e6cd42)
 
 * Me sentí seguro usando la aplicación.
+![image](https://github.com/user-attachments/assets/5f7f7487-d4a9-4504-b71e-bc3338102918)
 
 * Necesité aprender muchas cosas nuevas antes de poder usar la aplicación.
+![image](https://github.com/user-attachments/assets/806ea1dc-c09f-463c-828e-04e8f4ba115c)
 
-Un puntaje SUS ≥ 68% indica una experiencia positiva.
+Recibimos comentarios positivos por parte de los usuarios en la prueba, les pareció intuitiva y facil de manipular la aplicación
 
